@@ -1625,3 +1625,30 @@ Testimone: **Piano di lunedì 30/11, ore 08:15 (nessun ordine, borsa chiusa)**
 
 **Prezzi corretti:** LDO 62, CPR 7,0, ENI 27,5, MONC 52, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65.
 30/11 08:16 [piano] sveglia 2026-11-30-piano già fatta: non riparte
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:03<00:00,  1.90s/it]Fetching 2 files: 100%|██████████| 2/2 [00:03<00:00,  1.90s/it]
+30/11 09:17 [apertura] patrimonio 100,774.27 € — 0 ordini eseguiti, 0 respinti
+Analisi: Apertura tranquilla: il FTSE MIB è in rialzo e le banche salgono di circa l'1%. Questa settimana escono i dati sull'inflazione dell'eurozona. I funzionari della BCE continuano a segnalare altri rialzi dei tassi: aiuta le banche, pesa sulle utility. Nessuna nuova sui conti dei titoli in portafoglio.
+- **MONC** è a 40,2, poco sopra lo stop (39,1): la decisione presa stamattina resta tenere, senza rinforzi.
+- **CPR** è a 6,77, sotto la soglia di vendita di 7,05.
+- **Contanti** al 28,5%, dentro la fascia 20–40% e sotto il 30%: nessuna tranche obbligatoria.
+
+Nessun prezzo offre un motivo chiaro per comprare o vendere, quindi non faccio niente e lascio solo l'ordine condizionato su Campari.
+Testimone: **Lunedì 30/11, ore 09:19**
+
+**Fatto:** nessun ordine. Resta attiva la vendita di 440 CPR se sale a 7,05 o più.
+
+**Situazione:** contanti al 28,5%, dentro la fascia 20–40%, nessuna tranche obbligatoria. Finanza al 18%: niente acquisti in questo settore.
+
+**MONC (40,2):** la decisione è tenere, senza rinforzi. Se scatta lo stop a circa 39,1, accetto la vendita e non la ricompro oggi.
+
+**Da controllare per primo alle 12:43:**
+- MONC rispetto allo stop.
+- Il dato sull'inflazione dell'eurozona e la reazione di banche e utility.
+- CPR rispetto a 7,05.
+
+**Stop:** MONC circa 39,1, ISP 5,34, AMP 10,62, ENI 22,7, PIRC 5,92, UNI 22,6, PRY 92,2, A2A 2,02.
+
+**Livelli di torto:** UNI 22, AMP 10,8, MONC 38,6, ENI 22,5, CPR 5,5, PRY 92, FBK 18,8, LDO 44, UCG 66, PIRC 6,0, A2A 2,05, ISP 5,5, ENEL 8,5, PST 21,5.
+
+**Prezzi corretti:** LDO 62, CPR 7,0, ENI 27,5, MONC 52, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65.
