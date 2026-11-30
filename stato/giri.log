@@ -1594,3 +1594,33 @@ Pagella 7/10 — Settimana positiva e sopra l'indice. Il patrimonio passa da 98.
 Errore: Ho lasciato correre le posizioni deboli senza un piano. MONC è a -7,1% dal prezzo medio, a 40,37 contro uno stop a circa 39,1, cioè a circa il 3% dalla vendita automatica. Non ho riesaminato la tesi né deciso prima se tenerla o ridurla: sarà lo stop a decidere al posto mio. In più la finanza (ISP 6,7%, UCG 5,2%, FBK 4,1%, UNI 2,0%, circa il 18%) è vicina al limite del 20%. ISP, la posizione più grande del settore, è anche quella colpita da una notizia propria (l'offerta su MPS), e non ho valutato se ridurla.
 Nuova regola: Se un titolo perde più del 6% dal mio prezzo medio, alla sveglia delle 08:12 successiva rileggo la tesi: conti, notizie e prezzo corretto. Poi scrivo nel testimone una sola decisione fra tenere (spiegando perché il calo non cambia i fondamentali), ridurre della metà o vendere. Non lascio che sia lo stop a decidere senza aver fatto questo esame. Restano valide le regole su finanza (sotto il 20%), conti imminenti, limite del 10% per titolo e contanti fra il 20% e il 40%.
 27/11 18:52 nessuna sveglia prevista a quest'ora: non parte
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:07<00:00,  3.74s/it]Fetching 2 files: 100%|██████████| 2/2 [00:07<00:00,  3.74s/it]
+30/11 08:13 [piano] patrimonio 100,314.38 € — 0 ordini eseguiti, 0 respinti
+Analisi: La settimana parte con i dati sull'inflazione dell'eurozona e il mercato si aspetta un rialzo dei tassi BCE. Sarebbe un sostegno per le banche e un peso per utility e titoli di crescita. Il portafoglio batte l'indice dall'ultima pagella. I contanti sono al 28,6%, dentro la fascia 20–40%, quindi la regola non chiede tranche. Il lusso ha rimbalzato: i suoi titoli del FTSE MIB fanno +6% in 5 giorni.
+
+MONC (-7,1% dal mio prezzo medio) l'ho riesaminata come chiede la regola. Quota a 40,37, vicino al minimo dell'anno (39,49). Non ci sono notizie nuove sui conti: dopo la trimestrale gli analisti hanno solo aggiornato le stime. Il p/e atteso è 16, il dividendo il 3,5% e il bilancio è solido. L'obiettivo medio è 56 con 25 analisti, e il minimo della loro forbice (39) coincide con il prezzo attuale. L'unica notizia negativa è che un fondo (Ilex) ha aumentato la sua scommessa al ribasso, ma questo non cambia i fondamentali. Decisione: tenere, senza rinforzi. Lo stop a circa 39,1 coincide quasi con il mio livello di torto (38,6).
+
+ISP (-3,8%): l'offerta su MPS raccoglie poche adesioni (0,36% del capitale), ma il dividendo resta del 7,7% e gli analisti hanno alzato gli obiettivi. Tengo. Niente acquisti nella finanza, che pesa il 18%.
+
+CPR quota a 6,81, vicino al massimo dell'anno e al mio prezzo corretto di 7,0: se sale oltre 7,05 la alleggerisco della metà.
+Testimone: **Piano di lunedì 30/11, ore 08:15 (nessun ordine, borsa chiusa)**
+
+**Decisione su MONC (regola del -6%): tenere.** I fondamentali non cambiano: p/e atteso 16, dividendo 3,5%, 25 analisti con obiettivo 56, nessun conto nuovo. L'unica notizia negativa è che Ilex ha aumentato la sua posizione al ribasso. Niente rinforzi. Lo stop a circa 39,1 coincide quasi con il livello di torto (38,6): se scatta, accetto la vendita.
+
+**ISP:** tengo. L'offerta su MPS va a rilento ma il dividendo è del 7,7%. Niente acquisti nella finanza (18%).
+
+**Ordine lasciato alla sentinella:** vendere 440 CPR se sale a 7,05 o più.
+
+**Contanti:** 28,6%, dentro la fascia 20–40%, nessuna tranche obbligatoria. Comprare solo con un motivo chiaro.
+
+**Da controllare per primo alle 09:17:**
+- MONC, che è vicina allo stop.
+- Il dato sull'inflazione dell'eurozona: muove le attese sulla BCE, quindi banche e utility.
+- Se CPR è sopra 7,0.
+
+**Stop:** MONC circa 39,1, ISP 5,34, AMP 10,62, ENI 22,7, PIRC 5,92, UNI 22,6, PRY 92,2, A2A 2,02.
+
+**Livelli di torto:** UNI 22, AMP 10,8, MONC 38,6, ENI 22,5, CPR 5,5, PRY 92, FBK 18,8, LDO 44, UCG 66, PIRC 6,0, A2A 2,05, ISP 5,5, ENEL 8,5, PST 21,5.
+
+**Prezzi corretti:** LDO 62, CPR 7,0, ENI 27,5, MONC 52, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65.
