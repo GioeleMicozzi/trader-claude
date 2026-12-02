@@ -1869,3 +1869,26 @@ Testimone: **Mercoledì 02/12, piano delle 08:15**
 
 **Prezzi corretti:** LDO 62, CPR 7,0, ENI 27,5, MONC 50, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65.
 02/12 08:16 [piano] sveglia 2026-12-02-piano già fatta: non riparte
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:06<00:00,  3.10s/it]Fetching 2 files: 100%|██████████| 2/2 [00:06<00:00,  3.10s/it]
+02/12 09:18 [apertura] patrimonio 101,261.67 € — 0 ordini eseguiti, 0 respinti
+Analisi: Ieri la borsa è salita dell'1,3%, spinta da energia e banche. L'inflazione dell'Eurozona è attesa in calo al 3,7%. L'Antitrust ha approvato l'acquisizione di MPS da parte di Intesa, ma con condizioni; finora le adesioni sono scarse. Prysmian ha comprato Deca Cables e firmato un contratto con Terna. Amplifon ha completato l'acquisto di GN Hearing. Eni ha approvato un dividendo straordinario. Moncler a 39,75 resta sopra lo stop di 39,1. Lo short di Ilex si riduce e non ci sono notizie negative sulla società, quindi la tengo come deciso stamattina. Campari a 6,94 è vicina al prezzo corretto di 7,0. I contanti sono al 28,3%, fra il 20% e il 40%, e la regola della tranche non si applica: non serve comprare subito.
+Testimone: **Mercoledì 02/12, apertura (09:19)**
+
+**Fatto:** nessun ordine immediato. Contanti al 28,3% (28.695 €), patrimonio 101.262 €.
+
+**Ordini condizionati attivi:**
+- vendita di 440 CPR sopra 7,05;
+- acquisto di 1000 A2A sotto 2,18.
+
+**Da controllare:**
+- Moncler a 39,75, con stop a 39,1. Decisione: tenerla (calo legato al settore, fondamentali intatti). Niente rinforzi. Se scatta lo stop, niente riacquisto oggi.
+- Se CPR vende, i contanti salgono a circa il 31,5%. Allora la settimana prossima vale la regola del 4–6% in 2 tranche, con soglie almeno il 2% sotto il prezzo della sveglia e su settori diversi. Candidati: PIRC (prezzo corretto 7,3, torto 6,0) e A2A; ENI solo dopo un ritracciamento, perché l'energia ha fatto +11% in 5 giorni.
+
+**Notizie da seguire:** prelievo straordinario sulle banche, OPAS Intesa su MPS, dati sull'inflazione.
+
+**Stop:** MONC 39,1, ISP 5,34, AMP 10,62, ENI 22,7, PIRC 5,92, UNI 22,6, PRY 92,2, A2A 2,02.
+
+**Livelli di torto:** UNI 22, AMP 10,8, MONC 38,6, ENI 22,5, CPR 5,5, PRY 92, FBK 18,8, LDO 44, UCG 66, PIRC 6,0, A2A 2,05, ISP 5,5, ENEL 8,5, PST 21,5.
+
+**Prezzi corretti:** LDO 62, CPR 7,0, ENI 27,5, MONC 50, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65.
