@@ -1,5 +1,5 @@
 {
- "contanti": 28695.106589000003,
+ "contanti": 31801.712509000005,
  "posizioni": {
   "ISP.MI": {
    "quantita": 1180,
@@ -47,7 +47,7 @@
    "dal": "2026-10-30T17:09"
   },
   "CPR.MI": {
-   "quantita": 880,
+   "quantita": 440,
    "prezzo_medio": 6.305272727272728,
    "dal": "2026-11-02T09:01"
   },
@@ -262,6 +262,17 @@
    "prezzo": 101.9,
    "costi": 3.29,
    "motivo": "Rinforzo sul ritracciamento: -7% in 5 giorni, -35% dal massimo dell'anno. Prezzo corretto 135: p/e atteso 16,4, ROE 17%, domanda di cavi legata all'intelligenza artificiale. Gli analisti indicano 152 (21 analisti). Avrei torto sotto 92. La posizione salirebbe a circa il 5% e l'industria a circa il 17%."
+  },
+  {
+   "id": "2026-12-02-1415-sentinella-CPR.MI-vendi",
+   "quando": "2026-12-02T14:15",
+   "azione": "vendi",
+   "simbolo": "CPR.MI",
+   "quantita": 440,
+   "prezzo": 7.064,
+   "costi": 1.55,
+   "motivo": "Campari sopra il prezzo corretto di 7,0, sul massimo dell'anno: vendo metà della posizione (circa +12% dal prezzo medio)",
+   "utile": 332.29
   }
  ],
  "andamento": [
@@ -841,30 +852,30 @@
   "SPM.MI": 5.106,
   "STMMI.MI": 39.09,
   "TPRO.MI": 19.2,
-  "ENI.MI": 25.305,
-  "ENEL.MI": 9.795,
-  "ISP.MI": 5.807,
-  "UCG.MI": 78.88,
+  "ENI.MI": 25.27,
+  "ENEL.MI": 9.828,
+  "ISP.MI": 5.83,
+  "UCG.MI": 79.23,
   "STLAM.MI": 3.31,
   "RACE.MI": 365.45,
   "G.MI": 44.54,
   "TIT.MI": 5.499,
-  "PST.MI": 24.35,
+  "PST.MI": 24.43,
   "MB.MI": 26.34,
   "BAMI.MI": 13.895,
   "BPE.MI": 12.526,
-  "LDO.MI": 52.98,
+  "LDO.MI": 53.14,
   "PRY.MI": 108.2,
-  "MONC.MI": 39.95,
+  "MONC.MI": 40.0,
   "TEN.MI": 26.98,
   "SRG.MI": 6.192,
   "TRN.MI": 9.578,
-  "A2A.MI": 2.228,
+  "A2A.MI": 2.234,
   "HER.MI": 3.756,
-  "CPR.MI": 6.976,
-  "AMP.MI": 11.925,
+  "CPR.MI": 7.064,
+  "AMP.MI": 11.95,
   "REC.MI": 52.75,
-  "FBK.MI": 21.45,
+  "FBK.MI": 21.47,
   "BMED.MI": 21.81,
   "INW.MI": 7.465,
   "NEXI.MI": 4.529,
@@ -873,7 +884,7 @@
   "BMPS.MI": 10.964,
   "BC.MI": 85.52,
   "IG.MI": 9.268,
-  "UNI.MI": 26.06,
+  "UNI.MI": 26.22,
   "LTMC.MI": 27.33,
   "ABP.MI": 5.3,
   "AAT.MI": 1.16,
@@ -1118,7 +1129,7 @@
   "PIA.MI": 2.224,
   "PINF.MI": 1.215,
   "PQ.MI": 2.19,
-  "PIRC.MI": 6.3,
+  "PIRC.MI": 6.29,
   "PMED.MI": 4.7,
   "PLN.MI": 3.9,
   "PLC.MI": 3.07,
@@ -1226,7 +1237,8 @@
    "soglia": 7.05,
    "motivo": "Campari sopra il prezzo corretto di 7,0, sul massimo dell'anno: vendo metà della posizione (circa +12% dal prezzo medio)",
    "data": "2026-12-02",
-   "da": "2026-12-02-meta"
+   "da": "2026-12-02-meta",
+   "esito": "14:15 a 7.064: eseguito"
   },
   {
    "azione": "compra",
