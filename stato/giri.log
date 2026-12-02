@@ -1893,3 +1893,27 @@ Testimone: **Mercoledì 02/12, apertura (09:19)**
 
 **Prezzi corretti:** LDO 62, CPR 7,0, ENI 27,5, MONC 50, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65.
 02/12 09:21 [apertura] sveglia 2026-12-02-apertura già fatta: non riparte
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files:  50%|█████     | 1/2 [00:00<00:00,  9.42it/s]Fetching 2 files: 100%|██████████| 2/2 [00:06<00:00,  3.82s/it]Fetching 2 files: 100%|██████████| 2/2 [00:06<00:00,  3.26s/it]
+02/12 12:43 [meta] patrimonio 101,425.76 € — 0 ordini eseguiti, 0 respinti
+Analisi: A metà seduta non è cambiato niente che cambi i fondamentali. Il FTSE MIB è positivo e torna intorno a 50.000 punti. Campari sale a 6,98 (+1,7% oggi, massimo dell'anno) con la promozione di UBS. Resta poco sotto la soglia di vendita di 7,05, che lascio invariata: il mio prezzo corretto di 7,0 non cambia per un solo rialzo. A2A quota 2,228, sopra la soglia di acquisto di 2,18. Moncler risale a 39,95, ancora vicina allo stop di 39,1. Su Intesa e MPS l'Antitrust ha dato il via libera con condizioni, e Unipol riceverà degli sportelli: notizie già attese, che non cambiano le tesi su ISP e UNI. Nessun intervento.
+Testimone: **Mercoledì 02/12, metà seduta (12:45)**
+
+**Fatto:** nessun ordine. Patrimonio 101.426 €, contanti 28.695 € (28,3%).
+
+**Ordini condizionati attivi:**
+- vendita di 440 CPR sopra 7,05 (CPR era a 6,976);
+- acquisto di 1000 A2A sotto 2,18 (A2A era a 2,228).
+
+**Alla chiusura:**
+- Controllare se uno dei due ordini è scattato.
+- Moncler a 39,95, con stop a 39,1. Decisione: tenerla, niente rinforzi.
+- Se CPR vende, i contanti salgono a circa il 31,5%. Allora la settimana prossima vale la regola del 4–6% in 2 tranche, con soglie almeno il 2% sotto il prezzo della sveglia e su settori diversi. Candidati: PIRC (prezzo corretto 7,3, torto 6,0) e A2A. ENI solo dopo un ritracciamento.
+
+**Stop:** MONC 39,1, ISP 5,34, AMP 10,62, ENI 22,7, PIRC 5,92, UNI 22,6, PRY 92,2, A2A 2,02.
+
+**Livelli di torto:** UNI 22, AMP 10,8, MONC 38,6, ENI 22,5, CPR 5,5, PRY 92, FBK 18,8, LDO 44, UCG 66, PIRC 6,0, A2A 2,05, ISP 5,5, ENEL 8,5, PST 21,5.
+
+**Prezzi corretti:** LDO 62, CPR 7,0, ENI 27,5, MONC 50, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65.
+
+**Notizie da seguire:** prelievo straordinario sulle banche, chiusura dell'OPAS Intesa su MPS, dati sull'inflazione.
