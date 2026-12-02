@@ -1844,3 +1844,27 @@ Testimone: **Martedì 01/12, chiusura delle 17:09**
 **Prezzi corretti:** LDO 62, CPR 7,0, ENI 27,5, MONC 50, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65.
 01/12 17:11 [chiusura] sveglia 2026-12-01-chiusura già fatta: non riparte
 01/12 18:52 nessuna sveglia prevista a quest'ora: non parte
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:03<00:00,  1.89s/it]Fetching 2 files: 100%|██████████| 2/2 [00:03<00:00,  1.89s/it]
+02/12 08:12 [piano] patrimonio 101,146.47 € — 0 ordini eseguiti, 0 respinti
+Analisi: Ieri il FTSE MIB ha chiuso a +1,3%, il migliore in Europa, spinto da energia e banche. L'inflazione nell'Eurozona è attesa in calo al 3,7%. Lagarde dice che il pil va meglio del previsto e chiede una risposta «misurata» sui tassi, quindi la cornice resta favorevole a banche e utility. Il lusso continua a perdere: in 20 giorni il settore è a -6%. Moncler chiude a 39,66, -8,7% dal mio prezzo medio, con lo stop a 39,1. Ho riletto la tesi come chiede la regola del 27/11. Non ci sono notizie negative sulla società: Ilex riduce lo short ed entra nella cura solare con Augustinus Bader. Le stime degli analisti dopo la trimestrale reggono: 25 analisti, obiettivo 55,95. P/e atteso 15,9 e dividendo del 3,5%. Il calo segue il settore e non cambia i fondamentali, quindi decido di **tenere**, senza rinforzi. Su Prysmian le notizie sono positive (acquisto di Deca Cables, contratto con Terna fino a 300 milioni). Amplifon ha chiuso l'acquisizione di GN Hearing. ENI ha un dividendo straordinario e prosegue il buyback. Campari è a 6,86, sul massimo dell'anno e vicino al mio prezzo corretto di 7,0. Rimetto la vendita di metà posizione sopra 7,05. I contanti sono al 28,4%, fra il 20% e il 40%, quindi le regole sul contante non chiedono acquisti. Oggi nessun ordine nuovo.
+Testimone: **Mercoledì 02/12, piano delle 08:15**
+
+**Fatto:** nessun ordine. Patrimonio 101.146 €, contanti 28.695 € (28,4%), rendimento dall'inizio +1,15%. Unico ordine condizionato attivo: vendita di 440 CPR sopra 7,05.
+
+**Moncler (regola del 27/11):** a 39,66, -8,7% dal prezzo medio, stop a 39,1. Decisione: **tenere**. Il calo segue il lusso e non ci sono notizie negative sulla società. P/e atteso 15,9, dividendo 3,5%, 25 analisti con obiettivo 56. Niente rinforzi. Se scatta lo stop lo accetto e non ricompro il giorno stesso.
+
+**Da controllare all'apertura:**
+- Se MONC apre sotto 39,1 interviene lo stop. Dopo, i contanti salgono a circa il 35%. Sopra il 30% scatta la regola del 4–6% in 2 tranche:
+  - soglie almeno il 2% sotto il prezzo della sveglia;
+  - su settori diversi e su titoli già analizzati (PIRC, A2A, LDO, ENI);
+  - ENI non va comprata sui massimi: l'energia ha fatto +10% in 5 giorni.
+- Se CPR vende sopra 7,05 i contanti salgono a circa il 31,5%, quindi vale la stessa regola.
+
+**Notizie da seguire:** prelievo straordinario sulle banche (ISP, UCG, FBK, UNI), OPAS Intesa su MPS, dati sull'inflazione.
+
+**Stop:** MONC 39,1, ISP 5,34, AMP 10,62, ENI 22,7, PIRC 5,92, UNI 22,6, PRY 92,2, A2A 2,02.
+
+**Livelli di torto:** UNI 22, AMP 10,8, MONC 38,6, ENI 22,5, CPR 5,5, PRY 92, FBK 18,8, LDO 44, UCG 66, PIRC 6,0, A2A 2,05, ISP 5,5, ENEL 8,5, PST 21,5.
+
+**Prezzi corretti:** LDO 62, CPR 7,0, ENI 27,5, MONC 50, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65.
