@@ -1949,3 +1949,43 @@ Testimone: **Mercoledì 02/12, chiusura (17:10)**
 - Integrazione di GN Hearing in Amplifon.
 02/12 17:11 [chiusura] sveglia 2026-12-02-chiusura già fatta: non riparte
 02/12 18:52 nessuna sveglia prevista a quest'ora: non parte
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:06<00:00,  3.13s/it]Fetching 2 files: 100%|██████████| 2/2 [00:06<00:00,  3.13s/it]
+03/12 08:12 [piano] patrimonio 101,881.46 € — 0 ordini eseguiti, 0 respinti
+Analisi: Piazza Affari ha chiuso in rialzo per la quinta seduta di fila (FTSE MIB a 50.428). Salgono soprattutto energia (+11,6% in 5 giorni per i titoli del FTSE MIB), tecnologia e industria. Lane (BCE) giudica appropriato un rialzo di 25 punti base a dicembre: aiuta le banche, pesa sulle utility. La finanza è al 18,2% del portafoglio: niente acquisti di banche. Notizie sui titoli in portafoglio: l'Antitrust approva l'OPAS di Intesa su MPS, con cessione di sportelli; Eni prosegue il riacquisto di azioni proprie; Prysmian compra Deca Cables e firma un contratto con Terna fino a 300 milioni; Amplifon chiude l'acquisizione di GN Hearing. Nessuno di questi fatti cambia in peggio le tesi.
+
+Esame obbligatorio su Moncler (−8,2% dal mio prezzo medio, sopra la soglia del 6%). Non ci sono conti nuovi. L'unico fatto negativo è il taglio del prezzo obiettivo di HSBC, mentre Ilex riduce la posizione ribassista. Il p/e atteso è 16, contro una storia sopra 25, con bilancio solido. Venticinque analisti indicano in media 56: contano sul recupero della domanda di lusso, e il calo è di settore (−10,6% in 120 giorni per il lusso nel FTSE MIB), non della società. Decisione: tenere, senza rinforzi. Se il prezzo scende a 39,1 decide lo stop automatico: quel livello coincide con il torto tecnico, sotto il minimo dell'anno.
+
+Regola del contante: i contanti sono al 31,2%, sopra il 30%, quindi serve una tranche del 4–6% del patrimonio in 2 volte, su giorni e settori diversi. Prima tranche oggi su A2A. Il titolo è −5,6% in 20 giorni, quindi più del 3% sotto il massimo a 20 giorni, e quasi in pari sul mio prezzo medio (−0,5%). Ha p/e 10, dividendo del 4,6%, 7 analisti indicano 2,8. Prezzo corretto 2,65, avrei torto sotto 2,05. Soglia a 2,19, il 2% sotto il prezzo di ieri. Le utility salirebbero a circa il 12,5%. Esclusi gli altri candidati:
+- Pirelli: la soglia porterebbe la perdita oltre il −5% dal mio prezzo medio, che la regola vieta di rinforzare.
+- Eni: supererebbe quasi il 10% del patrimonio.
+- Amplifon: è appena salita del 9% in 5 giorni, non è un ritracciamento.
+Testimone: **Giovedì 03/12, piano delle 08:15**
+
+**Fatto:**
+- Lasciata alla sentinella una soglia: compra 1250 A2A se scende a 2,19. È la prima tranche della regola del contante, sulle utility.
+- Esame obbligatorio su Moncler (−8,2% dal prezzo medio). Decisione: tenere. Non ci sono conti nuovi, solo il taglio del prezzo obiettivo di HSBC. P/e atteso 16, 25 analisti indicano 56; il calo è di settore. Niente rinforzi. Lo stop a 39,1 resta e coincide con il torto.
+
+**Alle 09:17 controllare:**
+- Se A2A è scattata. Se il titolo apre in rialzo, la soglia resta comunque.
+- Moncler rispetto a 39,1.
+
+**Resta da fare:**
+- Seconda tranche venerdì 04/12, su un settore diverso dalle utility, con soglia almeno il 2% sotto il prezzo di quella sveglia. Il titolo deve quotare almeno il 3% sotto il massimo a 20 giorni.
+- Candidati: Amplifon (prezzo corretto 13,8, torto 10,8; peso ora circa il 3,6%), solo se ritraccia. Eni no: è già al 7,4% del patrimonio.
+- Pirelli: niente rinforzi finché resta oltre il −5% dal prezzo medio (prezzo medio 6,575; la soglia del −5% è circa 6,25). Ora è a 6,295, −4,3%.
+- Finanza al 18,2%: niente banche.
+
+**Campari:** restano 440 azioni a 7,058, sopra il prezzo corretto di 7,0. Valutare la vendita del resto sopra 7,3.
+
+**Stop:** MONC 39,1, ISP 5,34, AMP 10,62, ENI 22,7, PIRC 5,92, UNI 22,6, PRY 92,2, A2A circa 2,02 (lo stop si sposta se A2A scatta e cambia il prezzo medio).
+
+**Livelli di torto:** UNI 22, AMP 10,8, MONC 38,6, ENI 22,5, CPR 5,5, PRY 92, FBK 18,8, LDO 44, UCG 66, PIRC 6,0, A2A 2,05, ISP 5,5, ENEL 8,5, PST 21,5.
+
+**Prezzi corretti:** LDO 62, CPR 7,0, ENI 27,5, MONC 50, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65.
+
+**Notizie da seguire:**
+- Rialzo dei tassi BCE a dicembre, che Lane giudica appropriato: negativo per le utility.
+- Prelievo straordinario sulle banche.
+- OPAS Intesa su MPS: l'Antitrust ha dato il via libera.
+- Integrazione di GN Hearing in Amplifon.
