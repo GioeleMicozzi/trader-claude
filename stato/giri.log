@@ -2025,3 +2025,38 @@ Testimone: **Giovedì 03/12, sveglia delle 09:19**
 - OPAS Intesa su MPS, con il via libera dell'Antitrust.
 - Integrazione di GN Hearing in Amplifon.
 03/12 09:21 [apertura] sveglia 2026-12-03-apertura già fatta: non riparte
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:06<00:00,  3.41s/it]Fetching 2 files: 100%|██████████| 2/2 [00:06<00:00,  3.41s/it]
+03/12 12:43 [meta] patrimonio 101,614.48 € — 0 ordini eseguiti, 0 respinti
+Analisi: Cervello non disponibile: applico solo lo stop loss.
+Testimone: **Giovedì 03/12, sveglia delle 09:19**
+
+**Fatto:**
+- Nessun ordine immediato.
+- Lasciate due soglie alla sentinella:
+  - compra 1250 A2A sotto 2,19 (A2A aveva aperto a 2,238);
+  - vendi le 440 Campari restanti sopra 7,3.
+
+**Alle 12:43 controllare:**
+- Se A2A o Campari sono scattate.
+- Moncler (39,72) rispetto allo stop di 39,1. Decisione già presa: tenere, niente rinforzi.
+
+**Resta da fare:**
+- Seconda tranche venerdì 04/12, su un settore diverso dalle utility, con soglia almeno il 2% sotto il prezzo di quella sveglia. Il titolo deve quotare almeno il 3% sotto il massimo a 20 giorni.
+- Candidato: Amplifon (prezzo corretto 13,8, torto 10,8; ora a 12,17), solo se ritraccia.
+- Eni no: è già al 7,4%.
+- Pirelli (6,30, −4,2% dal prezzo medio): niente rinforzi sotto 6,25.
+- Finanza al 18,2%: niente banche.
+
+**Stop:** MONC 39,1, ISP 5,34, AMP 10,62, ENI 22,7, PIRC 5,92, UNI 22,6, PRY 92,2, A2A circa 2,02.
+
+**Livelli di torto:** UNI 22, AMP 10,8, MONC 38,6, ENI 22,5, CPR 5,5, PRY 92, FBK 18,8, LDO 44, UCG 66, PIRC 6,0, A2A 2,05, ISP 5,5, ENEL 8,5, PST 21,5.
+
+**Prezzi corretti:** LDO 62, CPR 7,0, ENI 27,5, MONC 50, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65.
+
+**Notizie da seguire:**
+- Rialzo dei tassi BCE a dicembre, che Lane giudica appropriato: negativo per le utility.
+- Prelievo straordinario sulle banche.
+- OPAS Intesa su MPS, con il via libera dell'Antitrust.
+- Integrazione di GN Hearing in Amplifon.
+[03/12 12:43: sveglia senza Claude, nessun ordine nuovo]
