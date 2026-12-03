@@ -2061,3 +2061,47 @@ Testimone: **Giovedì 03/12, sveglia delle 09:19**
 - Integrazione di GN Hearing in Amplifon.
 [03/12 12:43: sveglia senza Claude, nessun ordine nuovo]
 03/12 12:46 [meta] sveglia 2026-12-03-meta già fatta: non riparte
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:09<00:00,  4.52s/it]Fetching 2 files: 100%|██████████| 2/2 [00:09<00:00,  4.52s/it]
+03/12 17:08 [chiusura] patrimonio 101,576.69 € — 0 ordini eseguiti, 0 respinti
+Analisi: Il FTSE MIB è sceso nel pomeriggio, trascinato da Stellantis (−7%) e dalle banche (indice di settore fino a −3,7% in mattinata). Gli acquisti si sono concentrati su tecnologia, difesa (Leonardo +3,2%) e Prysmian (+3,4%). Stournaras (BCE) giudica molto probabile un rialzo dei tassi a dicembre: è un freno per le utility, mentre il prelievo straordinario resta un tema per le banche.
+
+**Le mie posizioni**
+- ISP, UCG e UNI perdono circa il 2,4% ciascuna. La finanza è al 17,9%, sotto il limite del 20%.
+- Moncler chiude a 39,56, il 9% sotto il mio prezzo medio e l'1,2% sopra lo stop di 39,1. Avevo già deciso di tenerla senza rinforzi: il p/e atteso è 16 e 25 analisti indicano 56. Il calo viene dal settore del lusso, non da conti peggiorati.
+- Eni stacca una cedola straordinaria di 0,46 € lunedì 7/12. Il prezzo calerà di circa 0,46 € per effetto meccanico, ma resta lontano dallo stop di 22,7.
+
+**Ordini**
+- Nessuna soglia è scattata oggi: A2A è a 2,242 contro la soglia di 2,19, Campari a 7,05 contro 7,3.
+- A 20 minuti dalla chiusura non apro posizioni nuove: un ingresso deve passare da una soglia della sentinella, non da un acquisto immediato a fine seduta.
+- Lascio attive fino alla chiusura le due soglie di stamattina.
+
+Contanti al 31,3%: questa settimana resta da fare la tranche prevista quando i contanti superano il 30%.
+Testimone: **Giovedì 03/12, sveglia delle 17:10**
+
+**Fatto:**
+- Nessun ordine immediato.
+- Lasciate fino alla chiusura le due soglie: compra 1250 A2A sotto 2,19 e vendi 440 Campari sopra 7,3. Controllare se sono scattate.
+- Contanti al 31,3%. Questa settimana non ho ancora fatto acquisti, quindi la tranche della regola del contante (oltre il 30%) è ancora da fare.
+
+**Domani, venerdì 04/12, controllare per primo:**
+- Moncler (39,56) rispetto allo stop di 39,1. Decisione: tenere, niente rinforzi. Il calo viene dal settore del lusso, i conti non sono peggiorati.
+- La tranche, con una soglia della sentinella almeno il 2% sotto il prezzo della sveglia e su un titolo almeno il 3% sotto il massimo a 20 giorni:
+  - A2A sotto circa 2,19 (oggi chiude a 2,242);
+  - in alternativa Amplifon (12,03, prezzo corretto 13,8, torto 10,8), con soglia intorno a 11,75.
+- Niente banche: la finanza è al 17,9%. Niente Eni: è già al 7,4%.
+- Pirelli (6,31): niente rinforzi.
+
+**Eni:** cedola straordinaria di 0,46 € lunedì 7/12. Il calo del prezzo sarà un effetto meccanico, non un segnale. Lo stop di 22,7 resta lontano.
+
+**Stop:** MONC 39,1, ISP 5,34, AMP 10,62, ENI 22,7, PIRC 5,92, UNI 22,6, PRY 92,2, A2A circa 2,02.
+
+**Livelli di torto:** UNI 22, AMP 10,8, MONC 38,6, ENI 22,5, CPR 5,5, PRY 92, FBK 18,8, LDO 44, UCG 66, PIRC 6,0, A2A 2,05, ISP 5,5, ENEL 8,5, PST 21,5.
+
+**Prezzi corretti:** LDO 62, CPR 7,0, ENI 27,5, MONC 50, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65.
+
+**Notizie da seguire:**
+- Rialzo dei tassi BCE a dicembre, giudicato probabile da Stournaras: negativo per le utility.
+- Prelievo straordinario sulle banche.
+- OPAS Intesa su MPS.
+- Venerdì alle 18:03 c'è la pagella: confrontare la settimana con il FTSE MIB.
