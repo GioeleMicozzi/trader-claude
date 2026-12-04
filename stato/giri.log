@@ -2107,3 +2107,45 @@ Testimone: **Giovedì 03/12, sveglia delle 17:10**
 - Venerdì alle 18:03 c'è la pagella: confrontare la settimana con il FTSE MIB.
 03/12 17:11 [chiusura] sveglia 2026-12-03-chiusura già fatta: non riparte
 03/12 18:53 nessuna sveglia prevista a quest'ora: non parte
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:06<00:00,  3.33s/it]Fetching 2 files: 100%|██████████| 2/2 [00:06<00:00,  3.33s/it]
+04/12 08:13 [piano] patrimonio 101,637.89 € — 0 ordini eseguiti, 0 respinti
+Analisi: Ieri Piazza Affari ha chiuso in calo, frenata da banche e Stellantis. Il mercato sconta un probabile rialzo dei tassi BCE a dicembre: è un rischio per le utility, ma de Cos parla con prudenza. Nei miei titoli non ci sono notizie che cambino i fondamentali. Amplifon ha chiuso l'acquisizione di GN Hearing. Prysmian ha un contratto con Terna e ha comprato Deca Cables. Eni prosegue il riacquisto di azioni proprie e staccherà la cedola lunedì. Leonardo ha nuovi contratti.
+
+Moncler perde l'8,9% dal mio prezzo medio, quindi oltre il 6%: ho riletto la tesi. Il calo viene dal settore del lusso (-8,7% in 20 giorni per i titoli del FTSE MIB) e da un obiettivo tagliato da HSBC. Non vengono dai conti: utile stabile intorno ai 630 milioni, p/e atteso 15,8, dividendo del 3,5%, 25 analisti con obiettivo medio 55,75. Decisione: tenere, senza rinforzi. Lo stop a 39,1 resta attivo.
+
+I contanti sono al 31,3%, sopra la soglia del 30%. Questa settimana non ho ancora fatto acquisti, quindi la tranche del 4-6% va fatta oggi con la sentinella. Uso due soglie su settori diversi:
+- Salute, Amplifon sotto 11,75. Prezzo corretto 13,8, avrei torto sotto 10,8. 17 analisti indicano 14,06.
+- Utility, A2A sotto 2,19 (circa il 2% sotto i 2,234 di ieri). Prezzo corretto 2,65, avrei torto sotto 2,05. 7 analisti indicano 2,8.
+
+Niente banche (la finanza è al 17,9%) e niente Eni (già al 7,4%).
+Testimone: **Venerdì 04/12, sveglia delle 08:14 (piano)**
+
+**Fatto:**
+- Nessun ordine: borsa chiusa.
+- Ieri non è scattata nessuna soglia. Campari ha ancora 440 azioni, A2A ne ha 1100.
+
+**Moncler (39,59, -8,9%, stop a 39,1):** ho fatto l'esame previsto quando la perdita supera il 6%. Decisione: tenere, senza rinforzi. Il calo viene dal settore e dal target tagliato da HSBC, non dai conti (utile stabile, p/e atteso 15,8, 25 analisti indicano 55,75). Se scatta lo stop, oggi non si ricompra.
+
+**Soglie della sentinella per oggi (tranche della regola del contante, contanti al 31,3%):**
+1. Compra 250 Amplifon sotto 11,75.
+2. Compra 1250 A2A sotto 2,19.
+3. Vendi 220 Campari sopra 7,3.
+
+**Da controllare alle 09:17:**
+- Lascio le soglie così come sono. Niente acquisti immediati: la regola vuole soglie almeno il 2% sotto il prezzo.
+- Se a fine giornata non è scattato nessun acquisto, la tranche passa alla settimana prossima, con soglie entro martedì.
+
+**Pagella delle 18:03:** confrontare la settimana con il FTSE MIB. Questa settimana ho fatto solo la vendita di metà Campari il 2/12.
+
+**Eni:** cedola straordinaria di 0,46 € lunedì 7/12. Il calo del prezzo è meccanico.
+
+**Stop:** MONC 39,1, ISP 5,34, AMP 10,62, ENI 22,7, PIRC 5,92, UNI 22,6, PRY 92,2, A2A circa 2,02.
+
+**Livelli di torto:** UNI 22, AMP 10,8, MONC 38,6, ENI 22,5, CPR 5,5, PRY 92, FBK 18,8, LDO 44, UCG 66, PIRC 6,0, A2A 2,05, ISP 5,5, ENEL 8,5, PST 21,5.
+
+**Prezzi corretti:** LDO 62, CPR 7,0, ENI 27,5, MONC 50, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65.
+
+**Limiti:** finanza sotto il 20% (oggi 17,9%). Pirelli: niente rinforzi.
+
+**Notizie da seguire:** rialzo dei tassi BCE a dicembre, prelievo straordinario sulle banche, OPAS di Intesa su MPS.
