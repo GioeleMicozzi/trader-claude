@@ -2179,3 +2179,38 @@ Testimone: **Venerdì 04/12, sveglia delle 09:19 (apertura)**
 
 **Limiti:** finanza sotto il 20% (oggi circa 17,8%). Pirelli: niente rinforzi.
 04/12 09:21 [apertura] sveglia 2026-12-04-apertura già fatta: non riparte
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:07<00:00,  3.72s/it]Fetching 2 files: 100%|██████████| 2/2 [00:07<00:00,  3.72s/it]
+04/12 12:43 [meta] patrimonio 101,617.33 € — 0 ordini eseguiti, 0 respinti
+Analisi: A metà seduta non è cambiato nulla di importante. Il mercato è misto. I tecnologici sono in vendita per i dubbi su OpenAI (STM -3,5%, Technoprobe -2,9%), ma non ne abbiamo in portafoglio. Utility e difesa tengono: Leonardo +1,7% grazie agli elicotteri AW101 venduti alla Norvegia, Enel +1%. Le banche hanno recuperato dopo l'apertura debole: Intesa è a 5,725, UniCredit a 77,97.
+
+Moncler è a 39,73: perde l'8,6% dal mio prezzo medio ed è circa l'1,6% sopra lo stop di 39,1. Il testimone non riportava la decisione richiesta dalla regola del 27/11, quindi rifaccio adesso l'esame della tesi. Non ci sono conti nuovi né guidance tagliata, e Ilex ha ridotto la posizione ribassista sul titolo. Il p/e atteso è 15,8, il dividendo il 3,5% e il bilancio solido. I 25 analisti indicano in media 55,75. Il calo viene dal settore: il lusso del FTSE MIB perde il 7% in 20 giorni. Decisione: tengo la posizione. Se scatta lo stop, lo accetto come regola.
+
+Su Campari, Citi sconsiglia di comprare ancora. È coerente con il prezzo corretto di 7,0 e con la soglia di vendita a 7,3, che quindi resta. Le soglie su Amplifon e A2A sono ancora valide: oggi non c'è nessun acquisto immediato.
+Testimone: **Venerdì 04/12, sveglia delle 12:46 (metà seduta)**
+
+**Fatto:** nessun ordine. Restano attive tre soglie della sentinella:
+1. Compra 250 Amplifon sotto 11,75.
+2. Compra 1250 A2A sotto 2,19.
+3. Vendi 220 Campari sopra 7,3.
+
+**Esame di Moncler (regola del 27/11):**
+- Situazione: -8,6% dal prezzo medio, prezzo 39,73, stop a 39,1.
+- Decisione: tengo. Il calo viene dal lusso nel suo insieme e i fondamentali non sono cambiati: p/e atteso 15,8, 25 analisti indicano 55,75, nessun conto nuovo.
+- Se scatta lo stop, oggi non si ricompra.
+
+**Alle 17:07 controllare:**
+- Se è scattato lo stop di Moncler.
+- Se sono scattate le soglie.
+- Intesa: prezzo 5,725, stop a 5,34.
+
+**Pagella delle 18:03:**
+- Confrontare la settimana con il FTSE MIB.
+- Se non scatta nulla, la tranche del 4-6% passa alla settimana prossima, con soglie entro martedì su 2 giorni diversi e settori diversi.
+- Eni: cedola straordinaria di 0,46 € lunedì 7/12.
+
+**Stop:** MONC 39,1, ISP 5,34, AMP 10,62, ENI 22,7, PIRC 5,92, UNI 22,6, PRY 92,2, A2A circa 2,02.
+
+**Prezzi corretti:** LDO 62, CPR 7,0, ENI 27,5, MONC 50, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65.
+
+**Limiti:** finanza sotto il 20% (oggi circa 17,9%). Pirelli: niente rinforzi.
