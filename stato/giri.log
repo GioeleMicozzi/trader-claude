@@ -2295,3 +2295,41 @@ Testimone: **Piano di lunedì 7/12, preparato alle 08:15. Nessun ordine inviato.
 
 **Limiti:** niente rinforzi su Pirelli (-4,4%) né su Moncler.
 07/12 08:17 [piano] sveglia 2026-12-07-piano già fatta: non riparte
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:03<00:00,  1.99s/it]Fetching 2 files: 100%|██████████| 2/2 [00:03<00:00,  1.99s/it]
+07/12 09:17 [apertura] patrimonio 101,043.13 € — 1 ordini eseguiti, 0 respinti
+Analisi: Lo stop ha venduto Moncler all'apertura a 39,07, con una perdita di circa 730 €. È il calo di tutto il lusso (-6,8% in 20 giorni nel FTSE MIB), non un cambio dei fondamentali, ma la regola resta: oggi niente riacquisto. I contanti sono al 37,9%, quindi resta la tranche settimanale del 4-6% (regola sopra il 30%).
+
+Mercato fermo. La BCE ha fatto capire che il 17/12 potrebbe alzare i tassi: per questo niente nuove utility, e A2A esce dai candidati anche dopo il taglio del giudizio di Morgan Stanley.
+
+I prezzi non confermano acquisti immediati, quindi tengo le soglie del piano su tre settori diversi:
+- **Salute:** Amplifon a 11,8.
+- **Industria:** Prysmian, soglia portata da 104 a 103,8 per restare almeno il 2% sotto il prezzo di adesso (106).
+- **Finanza:** Fineco a 20,6. Con questo acquisto la finanza salirebbe a circa il 19,7%, sempre sotto il 20%.
+
+Campari è a 7,19, sopra il mio prezzo corretto di 7,0. Resta la vendita se sale a 7,3.
+  vendi 166 MONC.MI a 39.07 — Stop automatico: -10% dal prezzo medio
+Testimone: **Lunedì 7/12, apertura (09:20). Nessun ordine diretto.**
+
+**Moncler:** lo stop l'ha venduta a 39,07 (-730 €). Oggi non si ricompra. Da domani la si può rivalutare, ma solo se il lusso si stabilizza. Prezzo corretto 50, minimo dell'anno toccato oggi.
+
+**Conto:** contanti 38,3 mila € (37,9%), patrimonio 101,0 mila €.
+
+**Ordini lasciati alla sentinella:**
+- compra 250 AMP se scende a 11,8
+- compra 25 PRY se scende a 103,8 (abbassata da 104)
+- compra 90 FBK se scende a 20,6
+- vendi 220 CPR se sale a 7,3
+
+**Tranche della settimana (4-6%):**
+- Va fatta su 2 giorni diversi. Se oggi scattano due acquisti, la terza soglia domani non la rimetto.
+- Se vendo Campari, reinvesto circa 800 € con queste soglie.
+- Se mercoledì sera non è scattato niente, giovedì all'apertura compro il 2-3% del patrimonio su AMP o PRY.
+
+**Alle 12:43 controllare:** se sono scattate soglie, il lusso, e Pirelli (-4,5%: niente rinforzi).
+
+**Stop:** ISP 5,34, AMP 10,62, ENI 22,7, PIRC 5,92, UNI 22,6, PRY 92,2, A2A 2,02.
+
+**Prezzi corretti:** LDO 62, CPR 7,0, ENI 27,5, MONC 50, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65.
+
+**BCE il 17/12:** niente nuove utility.
