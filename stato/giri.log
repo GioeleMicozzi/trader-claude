@@ -2252,3 +2252,45 @@ Pagella 6/10 — Settimana in rialzo, ma un po' sotto l'indice. Il patrimonio è
 Errore: La tranche del 4-6% prevista dalla regola del contante non è stata fatta. Con i contanti oltre il 30% ho messo solo due soglie (Amplifon sotto 11,75 e A2A sotto 2,19), entrambe ben sotto il prezzo, in una settimana in cui il mercato è salito: non è scattata nessuna. Intanto la vendita di metà Campari ha aumentato i contanti. In pratica la regola è stata rispettata solo sulla carta. Un errore secondario: ho rinforzato Moncler il 9/11 a 44,73, nel mezzo di un calo di tutto il lusso, e ora il titolo è a un passo dallo stop.
 Nuova regola: Se il mercoledì sera nessuna tranche della regola del contante è stata fatta e i contanti superano il 30%, il giovedì all'apertura compro la prima tranche (circa il 2-3% del patrimonio) su un titolo già analizzato, che quota almeno il 3% sotto il massimo a 20 giorni e a meno di 0,95 volte il mio prezzo corretto, senza aspettare una soglia più bassa. Inoltre metto ogni settimana soglie su almeno 3 candidati di settori diversi, non su 2. Quando vendo per prese di profitto, nella stessa sveglia preparo una soglia per reinvestire almeno la metà dell'incasso. Restano valide le regole su finanza (sotto il 20%), conti imminenti (niente acquisti nei 2 giorni prima), limite del 10% per titolo, niente rinforzi su titoli oltre il -5% dal prezzo medio e contanti fra il 20% e il 40%.
 04/12 18:53 nessuna sveglia prevista a quest'ora: non parte
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:06<00:00,  3.30s/it]Fetching 2 files: 100%|██████████| 2/2 [00:06<00:00,  3.30s/it]
+07/12 08:13 [piano] patrimonio 101,359.55 € — 0 ordini eseguiti, 0 respinti
+Analisi: Venerdì Piazza Affari ha chiuso una buona settimana. Oggi il rischio principale è la BCE: Moulin dice che a dicembre un rialzo dei tassi è «probabilmente necessario» e la riunione è il 17/12. Un rialzo aiuta le banche ma pesa sulle utility (9,9% del portafoglio). Per questo non aggiungo altre utility e lascio perdere A2A, anche se è vicina al minimo dell'anno.
+
+Il lusso resta debole: -6,7% in 20 giorni per i titoli del FTSE MIB. Moncler è a 39,54, sul minimo a 52 settimane e il 9% sotto il mio prezzo medio. Ho riletto la tesi: p/e atteso 15,9, dividendo 3,5%, conti dei nove mesi senza sorprese, 25 analisti con obiettivo 55. Il calo viene da tutto il settore, non dalla società. Decisione: tengo, e lascio decidere lo stop a 39,1 se il settore cede ancora.
+
+Eni ha staccato la cedola straordinaria di 0,46 €, quindi il suo calo è solo tecnico. Il buyback continua e il prezzo corretto resta 27,5.
+
+Campari è sul massimo dell'anno ma Citi ha tagliato il giudizio: tengo l'ordine per vendere altre 220 azioni se sale a 7,3.
+
+Per la tranche della regola del contante (contanti al 31,4%) metto soglie su 3 settori diversi:
+- **Salute, Amplifon:** l'integrazione di GN Hearing è completata e il gruppo arriva a 3,3 miliardi di ricavi.
+- **Industria, Prysmian:** ieri -3,9%, ma ha comprato Deca Cables e ha una nuova commessa in Grecia.
+- **Finanza, FinecoBank:** al massimo 90 azioni per restare sotto il 20% di finanza; un rialzo dei tassi la favorisce.
+Testimone: **Piano di lunedì 7/12, preparato alle 08:15. Nessun ordine inviato.**
+
+**Ordini lasciati alla sentinella:**
+- compra 250 AMP se scende a 11,8
+- compra 25 PRY se scende a 104
+- compra 90 FBK se scende a 20,6 (la finanza deve restare sotto il 20%)
+- vendi 220 CPR se sale a 7,3
+
+**Tranche settimanale del 4-6% (4.000-6.000 €):**
+- Deve essere fatta su 2 giorni diversi. Se oggi scattano due soglie, la terza la rinvio a domani.
+- Non compro lo stesso titolo due volte in una settimana.
+- Se mercoledì sera non è scattato niente, giovedì all'apertura compro direttamente il 2-3% del patrimonio su AMP o PRY.
+- Se vendo Campari a 7,3, reinvesto almeno metà dell'incasso (circa 800 €) con le soglie già messe.
+
+**Moncler:** esame fatto. Decisione: tengo, perché il calo viene da tutto il lusso e i fondamentali non sono cambiati. Lo stop a 39,1 è a meno dell'1% dal prezzo. Se scatta, oggi non si ricompra.
+
+**Eni:** la cedola straordinaria è stata staccata. Lo stop a 22,7 lo calcola il programma sul prezzo medio, quindi non lo posso cambiare. Non è un problema: il prezzo è a 24,79.
+
+**BCE:** riunione il 17/12, con probabile rialzo dei tassi. Niente nuove utility. A2A esce dai candidati finché la BCE non ha deciso.
+
+**Alle 09:17 controllare prima:** l'apertura di Moncler e del lusso, il prezzo di Prysmian dopo il -3,9% di ieri, e se Campari tiene sopra 7,1.
+
+**Stop:** MONC 39,1, ISP 5,34, AMP 10,62, ENI 22,7, PIRC 5,92, UNI 22,6, PRY 92,2, A2A 2,02.
+
+**Prezzi corretti:** LDO 62, CPR 7,0, ENI 27,5, MONC 50, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65.
+
+**Limiti:** niente rinforzi su Pirelli (-4,4%) né su Moncler.
