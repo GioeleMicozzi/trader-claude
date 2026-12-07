@@ -2334,3 +2334,37 @@ Testimone: **Lunedì 7/12, apertura (09:20). Nessun ordine diretto.**
 
 **BCE il 17/12:** niente nuove utility.
 07/12 09:21 [apertura] sveglia 2026-12-07-apertura già fatta: non riparte
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:05<00:00,  2.74s/it]Fetching 2 files: 100%|██████████| 2/2 [00:05<00:00,  2.74s/it]
+07/12 12:43 [meta] patrimonio 101,238.15 € — 0 ordini eseguiti, 0 respinti
+Analisi: A metà seduta non è cambiato niente di importante. Il mercato è poco mosso. Amplifon sale del 2,7% a 12,40 dopo che Morgan Stanley ha alzato il prezzo obiettivo a 13: la soglia di acquisto a 11,8 è lontana, ma resta valida. Eni perde l'1,1% perché oggi stacca il dividendo straordinario da 0,46 €: è un calo tecnico e i fondamentali non cambiano. A2A cede il 2,1% dopo un taglio di giudizio degli analisti ed è sul minimo dell'anno (2,187). Dal mio prezzo medio perde il 2,8%, lontano dal -6% che mi obbliga a rileggere la tesi, e lo stop è a 2,02. Campari è a 7,23, vicina alla soglia di vendita a 7,3. Pirelli è a -4,5% dal mio prezzo medio, sotto la soglia di esame del -6%: non la rinforzo. Le banche sono stabili e la BCE si avvia a un nuovo rialzo dei tassi il 17/12. I contanti sono al 37,8%, nella fascia prevista. Il piano dell'apertura resta valido: nessun ordine diretto, la sentinella mantiene le stesse soglie.
+Testimone: **Lunedì 7/12, metà seduta (12:45). Nessun ordine. Soglie lasciate invariate.**
+
+**Moncler:** venduta dallo stop alle 09:18 a 39,07 (-730 €). Oggi non si ricompra. Da domani si può rivalutare se il lusso si stabilizza. Prezzo corretto 50.
+
+**Conto:** contanti 38,3 mila € (37,8%), patrimonio 101,2 mila €.
+
+**Ordini lasciati alla sentinella:**
+- compra 250 AMP se scende a 11,8
+- compra 25 PRY se scende a 103,8
+- compra 90 FBK se scende a 20,6
+- vendi 220 CPR se sale a 7,3
+
+**Novità della mattina:**
+- Amplifon: Morgan Stanley ha alzato il prezzo obiettivo a 13, il titolo sale del 2,7% a 12,40.
+- Eni: oggi stacca il dividendo straordinario da 0,46 €, pagamento il 9/12. Il calo è tecnico.
+- A2A: taglio di giudizio degli analisti, il titolo è sul minimo dell'anno (2,187) e perde il 2,8% dal mio prezzo medio. Stop a 2,02.
+- Pirelli: -4,5% dal mio prezzo medio. Niente rinforzi.
+
+**Alle 17:07 controllare:**
+- se sono scattate soglie;
+- se Campari è stata venduta: in quel caso prepara una soglia per reinvestire almeno la metà dell'incasso;
+- A2A e Pirelli: se scendono oltre il -6% dal mio prezzo medio, domattina alle 08:12 va riesaminata la tesi.
+
+**Tranche della settimana (4-6%):** va fatta su 2 giorni diversi. Se mercoledì sera non è scattato niente, giovedì all'apertura compro il 2-3% del patrimonio su AMP o PRY.
+
+**Stop:** ISP 5,34, AMP 10,62, ENI 22,7, PIRC 5,92, UNI 22,6, PRY 92,2, A2A 2,02.
+
+**Prezzi corretti:** LDO 62, CPR 7,0, ENI 27,5, MONC 50, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65.
+
+**BCE il 17/12:** niente nuove utility.
