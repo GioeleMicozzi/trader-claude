@@ -2501,3 +2501,38 @@ Patrimonio 101.658 €, contanti 38.284 € (37,7%).
 - Conti di OVS il 15/12 e di Sesa il 17/12.
 - Alla chiusura: bilancio della giornata e conferma delle soglie.
 08/12 12:47 [meta] sveglia 2026-12-08-meta già fatta: non riparte
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:07<00:00,  3.52s/it]Fetching 2 files: 100%|██████████| 2/2 [00:07<00:00,  3.52s/it]
+Telegram non raggiungibile: <urlopen error [Errno 104] Connection reset by peer>
+08/12 17:08 [chiusura] patrimonio 101,337.45 € — 0 ordini eseguiti, 0 respinti
+Analisi: Seduta positiva per Piazza Affari (migliore in Europa, FTSE MIB sopra 50.000) grazie a banche ed energia. Stellantis ha perso il 5,2% ed è sui minimi. Philip Lane (BCE) ha detto che un rialzo dei tassi a dicembre sarebbe proporzionato: il rialzo del 17/12 resta probabile, a favore delle banche e contro le utility. Nessuna soglia è scattata: PRY ha chiuso a 103,75 (soglia 102,5), FBK a 21,34 (soglia 20,78), CPR a 7,14 (soglia di vendita 7,3). AMP è salita del 4,3% a 13,0: non è più un ritracciamento ed è vicina al mio prezzo corretto di 13,8, quindi tolgo la soglia d'acquisto. Il portafoglio vale 101.337 € (+1,34% dall'inizio). I contanti sono al 37,8%. Nessun titolo è oltre il -6% dal prezzo medio: PIRC è al -5,1%, A2A al -4,1%. Non faccio ordini immediati. Lascio attive PRY, FBK e la vendita di CPR fino alla chiusura.
+Testimone: **Martedì 8/12, chiusura (17:10). Nessun ordine oggi: nessuna soglia è stata toccata.**
+
+Patrimonio 101.337 €, contanti 38.284 € (37,8%).
+
+Prezzi in chiusura: PRY 103,75, FBK 21,34, AMP 13,015 (+4,3%), CPR 7,142, ENI 24,62, PIRC 6,24, A2A 2,156 (minimo dell'anno), ISP 5,725, UCG 79,02.
+
+Ho tolto la soglia su AMP: ora è vicina al prezzo corretto e non è più un ritracciamento.
+
+**Mercoledì alle 08:12:**
+- Rimettere le soglie su almeno 3 candidati di settori diversi, almeno il 2% sotto il prezzo della sveglia:
+  - PRY: 25 azioni a circa 101,5.
+  - FBK: 85 azioni a circa 20,9.
+  - Un terzo candidato fra ENI (energia, prezzo corretto 27,5, ma non rinforzare se scende sotto il -5% dal prezzo medio di 25,21, cioè sotto 23,95) e PST (prezzo corretto circa 27, avrei torto sotto 21,5; conti il 17/3).
+- Rimettere la vendita di CPR: 220 azioni a 7,3. Se scatta, preparare nella stessa sveglia una soglia per reinvestire almeno 800 €.
+
+**Se mercoledì sera nessuna tranche è scattata:** giovedì all'apertura compro il 2-3% del patrimonio (circa 2.500 €) su PRY o FBK, solo se valgono le condizioni: almeno il 3% sotto il massimo a 20 giorni e sotto 0,95 volte il prezzo corretto. PRY ci rientra già (103,75 contro 128 = 0,95 × 135).
+
+**Regole da ricordare:**
+- Niente rinforzi su PIRC (-5,1%) e A2A (-4,1%).
+- Se uno dei due passa il -6% dal prezzo medio, alla sveglia delle 08:12 rileggere la tesi e scrivere una sola decisione: tenere, ridurre della metà o vendere.
+
+**Stop:** ISP 5,34, AMP 10,62, ENI 22,7, PIRC 5,92, UNI 22,6, PRY 92,2, A2A 2,02, FBK 18,77, PST 21,65, ENEL 8,31, LDO 44,1, UCG 66,2, CPR 5,67.
+
+**Prezzi corretti:** LDO 62, CPR 7,0, ENI 27,5, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65.
+
+**Altro:**
+- BCE il 17/12, con un rialzo probabile: niente nuove utility.
+- Moncler resta fuori.
+- Conti di OVS il 15/12 e di Sesa il 17/12.
+- Stellantis è in caduta libera: da evitare.
