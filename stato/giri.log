@@ -2435,3 +2435,34 @@ Testimone: **Martedì 8/12, piano (08:14). Nessun ordine. Lasciate le soglie del
 - Moncler resta fuori finché il lusso non si stabilizza.
 - Conti di OVS il 15/12 e di Sesa il 17/12.
 08/12 08:16 [piano] sveglia 2026-12-08-piano già fatta: non riparte
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:03<00:00,  1.94s/it]Fetching 2 files: 100%|██████████| 2/2 [00:03<00:00,  1.94s/it]
+08/12 09:18 [apertura] patrimonio 101,588.55 € — 0 ordini eseguiti, 0 respinti
+Analisi: Apertura tranquilla. Le banche salgono (ISP e UCG +1,2%, FBK +1,6%). Amplifon guadagna il 4% dopo che Morgan Stanley ha alzato l'obiettivo. Prysmian è a 106,2 e recupera una parte del calo di ieri. Lane (BCE) giudica «proporzionato» un rialzo dei tassi a dicembre: è un sostegno per le banche e un peso per le utility, quindi resta il divieto di nuove utility prima del 17/12. Nessuna soglia del piano è stata toccata: PRY 106,2 contro 102,5, AMP 12,56 contro 12,22, FBK 21,47 contro 20,78, CPR 7,176 contro 7,3. I prezzi non confermano un acquisto immediato e la regola chiede ingressi su soglie almeno il 2% sotto. Tengo le soglie del piano. I contanti sono al 37,7%, dentro la forbice del 20–40%.
+Testimone: **Martedì 8/12, apertura (09:19). Nessun ordine: nessuna soglia è stata toccata.**
+
+Ho rimesso le stesse 4 soglie:
+- PRY: 25 azioni a 102,5.
+- AMP: 200 azioni a 12,22.
+- FBK: 85 azioni a 20,78.
+- CPR: vendita di 220 azioni a 7,3.
+
+Prezzi alla sveglia: PRY 106,2, AMP 12,56 (+4%), FBK 21,47, CPR 7,176.
+
+**Se scatta la vendita di CPR:** preparare nella stessa sveglia una soglia per reinvestire almeno 800 € (ENI a 24,0 o PST a 23,4).
+
+**Se mercoledì sera non è scattato niente** e i contanti sono sopra il 30% (ora 37,7%): giovedì all'apertura compro il 2-3% del patrimonio su AMP o PRY, solo se valgono le condizioni (sotto 0,95 volte il prezzo corretto, almeno il 3% sotto il massimo a 20 giorni).
+
+**Regole da ricordare:**
+- Non comprare due volte lo stesso titolo nella settimana.
+- Niente rinforzi su PIRC (6,28, -4,5%) e A2A (2,195, -2,4%, sul minimo dell'anno).
+- Il dividendo straordinario di ENI si incassa il 9/12.
+
+**Stop:** ISP 5,34, AMP 10,62, ENI 22,7, PIRC 5,92, UNI 22,6, PRY 92,2, A2A 2,02.
+
+**Prezzi corretti:** LDO 62, CPR 7,0, ENI 27,5, MONC 50, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65.
+
+**Altro:**
+- BCE il 17/12, con un rialzo probabile (Lane): niente nuove utility.
+- Moncler resta fuori.
+- Conti di OVS il 15/12 e di Sesa il 17/12.
