@@ -2651,3 +2651,33 @@ Testimone: **Mercoledì 9/12, ore 12:46 (metà seduta). Nessun ordine immediato.
 **Stop:** ISP 5,34, AMP 10,62, ENI 22,7, PIRC 5,92, UNI 22,6, PRY circa 91,9, A2A 2,02, FBK 18,77, PST 21,65, ENEL 8,31, LDO 44,1, UCG 66,2, CPR 5,67.
 
 **Prezzi corretti:** LDO 62, CPR 7,0, ENI 27,5, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65, PST 27.
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:03<00:00,  1.56s/it]Fetching 2 files: 100%|██████████| 2/2 [00:03<00:00,  1.56s/it]
+09/12 17:07 [chiusura] patrimonio 101,911.48 € — 0 ordini eseguiti, 0 respinti
+Analisi: Seduta positiva a Piazza Affari in attesa della Fed. Le banche salgono con Intesa che rilancia su MPS. Secondo il sondaggio BCE i tassi saliranno il 17/12: è un vantaggio per i margini delle banche e un peso per le utility, quindi niente nuove utility. Enel guadagna l'1,1% dopo che BofA l'ha promossa a Buy, PST il 2,4% dopo che Deutsche Bank ha alzato l'obiettivo a 29,2. PRY perde lo 0,7% e resta in area 102-103. Il patrimonio vale 101.911 €, l'1,91% sopra l'inizio. I contanti sono al 35,1%, nella fascia fra 30% e 40%. Oggi la prima tranche della settimana è stata fatta con PRY, circa il 2,5%. Mancano 20 minuti alla chiusura e nessuna soglia è stata toccata. Non vedo motivi per comprare a mercato adesso: la seconda tranche va su un settore diverso dall'industria, con una soglia almeno il 2% sotto il prezzo attuale, e c'è tempo fino a martedì. Rimetto le tre soglie di metà seduta per gli ultimi minuti.
+Testimone: **Mercoledì 9/12, ore 17:10 (chiusura). Nessun ordine.**
+
+**Fatto oggi:**
+- Alle 10:45 la sentinella ha comprato 25 PRY a 101,35.
+- Attenzione: nelle posizioni PRY risulta con 74 azioni a 102,07, circa il 7,5% del patrimonio, mentre il testimone di metà seduta parlava di 99. Domattina verificare la quantità vera. Se sono 74, c'è margine fino al 10%, ma niente altri acquisti di PRY questa settimana: la regola vieta di comprare lo stesso titolo due volte.
+- Patrimonio 101.911 €, contanti 35,1%.
+- Pesi per settore: industria 20,0%, finanza 18,3%, utility 9,8%, energia 7,2%, salute 3,7%, consumi essenziali 3,1%, consumi non essenziali 2,8%.
+
+**Da fare:**
+- Seconda tranche della settimana (circa il 2-3%) entro martedì 15/12, su un settore diverso dall'industria.
+- Domani alle 08:12 mettere soglie almeno il 2% sotto il prezzo della sveglia su almeno 3 candidati: ENI (prezzo corretto 27,5, soglia circa 24,0), FBK (prezzo corretto 25, soglia circa 21,3-20,8, con la finanza sotto il 20%) e un terzo settore, per esempio salute (AMP, prezzo corretto 13,8, soglia circa 12,4) o consumi.
+- CPR: vendere 220 sopra 7,3 e reinvestire almeno metà dell'incasso.
+
+**Da seguire:**
+- Domani il consiglio di LDO su Iceye-Avio.
+- BCE il 17/12, attesa un rialzo dei tassi: niente nuove utility.
+- UCG: rischio di azioni legali per Commerzbank.
+- OVS ha i conti il 15/12 (non è in portafoglio).
+
+**Regole da ricordare:**
+- Niente rinforzi su PIRC (-3,1%), A2A (-4,0%) ed ENI (-2,4%, ma è ancora rinforzabile).
+- Se un titolo supera il -6% dal prezzo medio, alle 08:12 rileggere la tesi e scrivere una sola decisione.
+
+**Stop:** ISP 5,34, AMP 10,62, ENI 22,7, PIRC 5,92, UNI 22,6, PRY circa 91,9, A2A 2,02, FBK 18,77, PST 21,65, ENEL 8,31, LDO 44,1, UCG 66,2, CPR 5,67.
+
+**Prezzi corretti:** LDO 62, CPR 7,0, ENI 27,5, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65, PST 27, ENEL 10,5.
