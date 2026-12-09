@@ -2538,3 +2538,49 @@ Ho tolto la soglia su AMP: ora è vicina al prezzo corretto e non è più un rit
 - Stellantis è in caduta libera: da evitare.
 08/12 17:11 [chiusura] sveglia 2026-12-08-chiusura già fatta: non riparte
 08/12 18:53 nessuna sveglia prevista a quest'ora: non parte
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:10<00:00,  5.32s/it]Fetching 2 files: 100%|██████████| 2/2 [00:10<00:00,  5.32s/it]
+09/12 08:13 [piano] patrimonio 101,186.47 € — 0 ordini eseguiti, 0 respinti
+Analisi: Ieri il FTSE MIB ha chiuso invariato a 49.765. La BCE dovrebbe alzare i tassi il 17/12: Lane ha detto che un rialzo sarebbe una risposta «proporzionata». Notizie sui titoli in portafoglio, nessuna che cambi i fondamentali:
+- Intesa alza la parte in contanti dell'offerta su MPS, ma solo se le adesioni superano il 90%: il costo resta contenuto.
+- UniCredit rischia azioni legali da alcuni fondi per l'operazione Commerzbank.
+- Leonardo ha il consiglio il 10/12 sull'offerta Iceye-Avio.
+- Morgan Stanley alza l'obiettivo su Amplifon.
+
+Contanti al 37,8%, sopra il 30%: la regola chiede una tranche del 4-6% del patrimonio entro la settimana e finora non ne è scattata nessuna. Metto soglie almeno il 2% sotto i prezzi di ieri su tre settori diversi:
+- **Industria:** Prysmian. Prezzo corretto 135, avrei torto sotto 92.
+- **Finanza:** FinecoBank. Prezzo corretto 25, avrei torto sotto 18,8. Dopo l'acquisto la finanza resterebbe sotto il 20%.
+- **Energia:** Eni. Prezzo corretto 27,5, avrei torto sotto 22,5. A 24,0 sarebbe il -4,8% dal prezzo medio, quindi ancora sopra il limite dei rinforzi (-5%).
+
+Resta la presa di profitto parziale su Campari a 7,3. Pirelli (-5,1%) e A2A (-4,1%) non hanno passato il -6%: niente riesame e niente rinforzi.
+Testimone: **Mercoledì 9/12, ore 08:15 (piano). Nessun ordine.**
+
+Patrimonio 101.186 €, contanti 38.284 € (37,8%).
+
+**Soglie lasciate alla sentinella:**
+- PRY: compra 25 se scende a 101,4.
+- FBK: compra 85 se scende a 20,8.
+- ENI: compra 40 se scende a 24,0.
+- CPR: vende 220 se sale a 7,3.
+
+**Alle 09:17:** controllare l'apertura. Se le soglie restano valide, non comprare subito: i nuovi ingressi passano dalla sentinella.
+
+**Se scatta la vendita di CPR:** nella stessa sveglia preparare una soglia per reinvestire almeno 800 € (per esempio PST circa 2% sotto il prezzo, prezzo corretto 27, avrei torto sotto 21,5).
+
+**Se mercoledì sera nessuna tranche è scattata:** giovedì all'apertura compro circa 2.500 € di PRY (circa 24 azioni). Valgono le condizioni: almeno il 3% sotto il massimo a 20 giorni e sotto 0,95 × 135 = 128. In alternativa FBK, se il prezzo è sotto 23,75.
+
+**Regole da ricordare:**
+- Niente rinforzi su PIRC (-5,1%) e A2A (-4,1%).
+- Se uno dei due supera il -6% dal prezzo medio, alla sveglia delle 08:12 rileggere la tesi e scrivere una sola decisione: tenere, ridurre della metà o vendere.
+- La finanza deve restare sotto il 20% (oggi 18%).
+
+**Stop:** ISP 5,34, AMP 10,62, ENI 22,7, PIRC 5,92, UNI 22,6, PRY 92,2, A2A 2,02, FBK 18,77, PST 21,65, ENEL 8,31, LDO 44,1, UCG 66,2, CPR 5,67.
+
+**Prezzi corretti:** LDO 62, CPR 7,0, ENI 27,5, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65, PST 27.
+
+**Altro:**
+- BCE il 17/12, rialzo probabile: niente nuove utility.
+- LDO ha il consiglio il 10/12 sull'offerta Iceye-Avio: controllare la notizia.
+- UCG rischia azioni legali per Commerzbank: tenere d'occhio.
+- Moncler e Stellantis restano fuori.
+- Conti di OVS il 15/12 e di Sesa il 17/12.
