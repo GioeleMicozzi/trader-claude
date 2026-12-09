@@ -1,5 +1,5 @@
 {
- "contanti": 38284.089699000004,
+ "contanti": 35746.539074,
  "posizioni": {
   "ISP.MI": {
    "quantita": 1180,
@@ -32,8 +32,8 @@
    "dal": "2026-10-27T09:19"
   },
   "PRY.MI": {
-   "quantita": 49,
-   "prezzo_medio": 102.43265306122449,
+   "quantita": 74,
+   "prezzo_medio": 102.06689189189188,
    "dal": "2026-10-27T09:19"
   },
   "UNI.MI": {
@@ -279,6 +279,16 @@
    "costi": 3.24,
    "motivo": "Stop automatico: -10% dal prezzo medio",
    "utile": -730.52
+  },
+  {
+   "id": "2026-12-09-1045-sentinella-PRY.MI-compra",
+   "quando": "2026-12-09T10:45",
+   "azione": "compra",
+   "simbolo": "PRY.MI",
+   "quantita": 25,
+   "prezzo": 101.35,
+   "costi": 3.8,
+   "motivo": "Tranche della regola del contante, settore industria. -35% dal massimo, p/e atteso 15,9, 21 analisti indicano 150. Prezzo corretto 135, avrei torto sotto 92. La posizione salirebbe a circa il 7,4%."
   }
  ],
  "andamento": [
@@ -953,30 +963,30 @@
   "SPM.MI": 5.13,
   "STMMI.MI": 37.0,
   "TPRO.MI": 18.17,
-  "ENI.MI": 24.765,
-  "ENEL.MI": 9.947,
-  "ISP.MI": 5.726,
-  "UCG.MI": 79.63,
+  "ENI.MI": 24.7,
+  "ENEL.MI": 10.0,
+  "ISP.MI": 5.739,
+  "UCG.MI": 79.67,
   "STLAM.MI": 3.028,
   "RACE.MI": 380.65,
   "G.MI": 45.18,
   "TIT.MI": 5.55,
-  "PST.MI": 23.9,
+  "PST.MI": 24.08,
   "MB.MI": 26.18,
   "BAMI.MI": 13.81,
   "BPE.MI": 12.304,
-  "LDO.MI": 55.84,
-  "PRY.MI": 101.85,
+  "LDO.MI": 55.69,
+  "PRY.MI": 101.35,
   "MONC.MI": 38.52,
   "TEN.MI": 27.51,
   "SRG.MI": 6.146,
   "TRN.MI": 9.322,
-  "A2A.MI": 2.16,
+  "A2A.MI": 2.158,
   "HER.MI": 3.718,
-  "CPR.MI": 7.214,
-  "AMP.MI": 13.07,
+  "CPR.MI": 7.188,
+  "AMP.MI": 12.745,
   "REC.MI": 52.75,
-  "FBK.MI": 21.37,
+  "FBK.MI": 21.49,
   "BMED.MI": 21.48,
   "INW.MI": 7.625,
   "NEXI.MI": 4.34,
@@ -985,7 +995,7 @@
   "BMPS.MI": 10.918,
   "BC.MI": 84.34,
   "IG.MI": 9.266,
-  "UNI.MI": 26.2,
+  "UNI.MI": 26.39,
   "LTMC.MI": 28.97,
   "ABP.MI": 5.45,
   "AAT.MI": 1.15,
@@ -1230,7 +1240,7 @@
   "PIA.MI": 2.262,
   "PINF.MI": 1.2,
   "PQ.MI": 2.22,
-  "PIRC.MI": 6.27,
+  "PIRC.MI": 6.315,
   "PMED.MI": 4.18,
   "PLN.MI": 3.92,
   "PLC.MI": 3.07,
@@ -1337,7 +1347,8 @@
    "soglia": 101.4,
    "motivo": "Tranche della regola del contante, settore industria. -35% dal massimo, p/e atteso 15,9, 21 analisti indicano 150. Prezzo corretto 135, avrei torto sotto 92. La posizione salirebbe a circa il 7,4%.",
    "data": "2026-12-09",
-   "da": "2026-12-09-apertura"
+   "da": "2026-12-09-apertura",
+   "esito": "10:45 a 101.35: eseguito"
   },
   {
    "azione": "compra",
