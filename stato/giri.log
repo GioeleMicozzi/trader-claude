@@ -2585,3 +2585,36 @@ Patrimonio 101.186 €, contanti 38.284 € (37,8%).
 - Moncler e Stellantis restano fuori.
 - Conti di OVS il 15/12 e di Sesa il 17/12.
 09/12 08:16 [piano] sveglia 2026-12-09-piano già fatta: non riparte
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:03<00:00,  1.50s/it]Fetching 2 files: 100%|██████████| 2/2 [00:03<00:00,  1.51s/it]
+09/12 09:17 [apertura] patrimonio 101,428.53 € — 0 ordini eseguiti, 0 respinti
+Analisi: Apertura tranquilla: il FTSE MIB è fermo intorno a 49.800 punti. PRY scende del 2,6% senza notizie e quota 101,85, vicino alla soglia di 101,4 e circa il 35% sotto il massimo dell'anno. ENI è a 24,77: il calo dei giorni scorsi viene dallo stacco del dividendo straordinario di 0,46 € del 7/12, quindi non da un peggioramento dei conti. FBK è a 21,37 e resta sopra la soglia di 20,8. CPR è a 7,21, sul massimo dell'anno, poco sotto la soglia di vendita di 7,3. UCG sale del 2,7% nonostante il rischio di azioni legali su Commerzbank. ISP ha rilanciato su MPS, cosa che pesa poco sul titolo. Nessun prezzo conferma un acquisto immediato. Lascio le soglie della sentinella e aggiungo un acquisto di PST a 23,4, per reinvestire l'incasso se scatta la vendita di CPR.
+Testimone: **Mercoledì 9/12, ore 09:19 (apertura). Nessun ordine immediato.**
+
+**Prezzi all'apertura:** PRY 101,85 (-2,6%, senza notizie), FBK 21,37, ENI 24,77 (ha staccato il dividendo straordinario di 0,46 € il 7/12), CPR 7,21, UCG 79,6 (+2,7%).
+
+**Soglie attive:**
+- PRY: compra 25 se scende a 101,4.
+- FBK: compra 85 se scende a 20,8.
+- ENI: compra 40 se scende a 24,0.
+- CPR: vende 220 se sale a 7,3.
+- PST: compra 35 se scende a 23,4 (nuova). Serve a reinvestire l'incasso di CPR. L'industria salirebbe a circa il 19-20%: se scattano sia PRY sia PST, niente altra industria.
+
+**Alle 12:43 controllare per primo:** quali soglie sono scattate in «ordini_condizionati_di_oggi».
+
+**Se mercoledì sera nessuna tranche è scattata:** giovedì all'apertura compro circa 2.500 € di PRY (circa 24 azioni), se il prezzo è sotto 128 e almeno il 3% sotto il massimo a 20 giorni. In alternativa FBK, se il prezzo è sotto 23,75.
+
+**Regole da ricordare:**
+- Niente rinforzi su PIRC (-4,6%) e A2A (-4,0%).
+- Se uno dei due supera il -6% dal prezzo medio, alla sveglia delle 08:12 rileggere la tesi e scrivere una sola decisione: tenere, ridurre della metà o vendere.
+- La finanza deve restare sotto il 20% (oggi 18,1%).
+
+**Stop:** ISP 5,34, AMP 10,62, ENI 22,7, PIRC 5,92, UNI 22,6, PRY 92,2, A2A 2,02, FBK 18,77, PST 21,65, ENEL 8,31, LDO 44,1, UCG 66,2, CPR 5,67.
+
+**Prezzi corretti:** LDO 62, CPR 7,0, ENI 27,5, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65, PST 27.
+
+**Altro:**
+- BCE il 17/12: niente nuove utility.
+- LDO ha il consiglio domani, 10/12, sull'offerta Iceye-Avio.
+- UCG rischia azioni legali per Commerzbank: tenere d'occhio.
+- Conti di OVS il 15/12 e di Sesa il 17/12.
