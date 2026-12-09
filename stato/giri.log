@@ -2619,3 +2619,35 @@ Testimone: **Mercoledì 9/12, ore 09:19 (apertura). Nessun ordine immediato.**
 - UCG rischia azioni legali per Commerzbank: tenere d'occhio.
 - Conti di OVS il 15/12 e di Sesa il 17/12.
 09/12 09:21 [apertura] sveglia 2026-12-09-apertura già fatta: non riparte
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files:  50%|█████     | 1/2 [00:00<00:00,  8.81it/s]Fetching 2 files: 100%|██████████| 2/2 [00:05<00:00,  3.34s/it]Fetching 2 files: 100%|██████████| 2/2 [00:05<00:00,  2.86s/it]
+09/12 12:44 [meta] patrimonio 101,407.55 € — 0 ordini eseguiti, 0 respinti
+Analisi: A metà seduta non è cambiato niente di importante. Alle 10:45 la sentinella ha comprato 25 Prysmian (PRY) a 101,35: è la prima tranche della settimana, circa il 2,5% del patrimonio, e la regola del contante è rispettata. Ora PRY vale 101,15 e pesa circa il 9,9% del patrimonio, vicino al limite del 10%. L'industria è al 19,9%. Il mercato è positivo: Intesa ha alzato l'offerta su Mps, BofA ha portato Enel a «compra», Campari ha un nuovo rialzo del prezzo obiettivo e Leonardo (LDO) ha il consiglio domani su Iceye-Avio. Nessun conto in uscita sui titoli che ho. Tolgo la soglia su Poste (PST): se scattasse, l'industria supererebbe il 20%. Restano le soglie su FinecoBank (FBK) per la finanza, su Eni (ENI) per l'energia e la vendita di Campari (CPR).
+Testimone: **Mercoledì 9/12, ore 12:46 (metà seduta). Nessun ordine immediato.**
+
+**Fatto oggi:**
+- Alle 10:45 la sentinella ha comprato 25 PRY a 101,35. Ora ho 99 azioni, al prezzo medio di 102,07.
+- PRY pesa circa il 9,9%: niente altri acquisti di PRY, è al limite del 10%.
+- Prima tranche della settimana fatta, circa il 2,5% del patrimonio. La regola del giovedì all'apertura non serve più.
+
+**Soglie attive:**
+- FBK: compra 85 se scende a 20,8. La finanza arriverebbe al 19,9%.
+- ENI: compra 40 se scende a 24,0.
+- CPR: vende 220 se sale a 7,3.
+
+**Soglia tolta:** PST, perché l'industria è già al 19,9%. Se CPR viene venduta, reinvestire almeno la metà dell'incasso su ENI, FBK o un settore nuovo, non sull'industria.
+
+**Alle 17:07 controllare per primo:** le soglie scattate in «ordini_condizionati_di_oggi». La seconda tranche della settimana va su un settore diverso dall'industria; tempo fino a martedì prossimo.
+
+**Altro da seguire:**
+- Domani, 10/12, il consiglio di LDO su Iceye-Avio.
+- BCE il 17/12: niente nuove utility.
+- UCG: rischio di azioni legali per Commerzbank.
+
+**Regole da ricordare:**
+- Niente rinforzi su PIRC (-3,8%) e A2A (-4,5%).
+- Se uno dei due supera il -6% dal prezzo medio, alla sveglia delle 08:12 rileggere la tesi e scrivere una sola decisione: tenere, ridurre della metà o vendere.
+
+**Stop:** ISP 5,34, AMP 10,62, ENI 22,7, PIRC 5,92, UNI 22,6, PRY circa 91,9, A2A 2,02, FBK 18,77, PST 21,65, ENEL 8,31, LDO 44,1, UCG 66,2, CPR 5,67.
+
+**Prezzi corretti:** LDO 62, CPR 7,0, ENI 27,5, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65, PST 27.
