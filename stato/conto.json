@@ -1,5 +1,5 @@
 {
- "contanti": 37351.729074,
+ "contanti": 35493.874324000004,
  "posizioni": {
   "ISP.MI": {
    "quantita": 1180,
@@ -52,8 +52,8 @@
    "dal": "2026-11-05T17:14"
   },
   "AMP.MI": {
-   "quantita": 300,
-   "prezzo_medio": 11.795,
+   "quantita": 450,
+   "prezzo_medio": 11.985,
    "dal": "2026-11-12T14:01"
   },
   "PIRC.MI": {
@@ -300,6 +300,16 @@
    "costi": 1.25,
    "motivo": "Presa di profitto prevista dal piano: il prezzo di 7,30 è sopra la soglia di 7,3, sopra il mio prezzo corretto di 7,0 e pari all'obiettivo degli analisti. Circa +16% dal prezzo medio. L'incasso, circa 1.600 €, si reinveste con le soglie su ENI, FBK e AMP.",
    "utile": 218.03
+  },
+  {
+   "id": "2026-12-10-1501-sentinella-AMP.MI-compra",
+   "quando": "2026-12-10T15:01",
+   "azione": "compra",
+   "simbolo": "AMP.MI",
+   "quantita": 150,
+   "prezzo": 12.365,
+   "costi": 3.1,
+   "motivo": "Tranche della regola del contante, settore salute, e reinvestimento dell'incasso di CPR. P/e atteso 14,2. Prezzo corretto 13,8 (17 analisti indicano 14,15), avrei torto sotto 10,8."
   }
  ],
  "andamento": [
@@ -999,30 +1009,30 @@
   "SPM.MI": 5.224,
   "STMMI.MI": 38.15,
   "TPRO.MI": 18.52,
-  "ENI.MI": 24.66,
-  "ENEL.MI": 10.054,
-  "ISP.MI": 5.737,
-  "UCG.MI": 79.66,
+  "ENI.MI": 24.77,
+  "ENEL.MI": 10.038,
+  "ISP.MI": 5.733,
+  "UCG.MI": 79.57,
   "STLAM.MI": 2.952,
   "RACE.MI": 375.5,
   "G.MI": 44.99,
   "TIT.MI": 5.567,
-  "PST.MI": 24.27,
+  "PST.MI": 24.25,
   "MB.MI": 26.29,
   "BAMI.MI": 13.82,
   "BPE.MI": 12.366,
-  "LDO.MI": 57.04,
-  "PRY.MI": 103.8,
+  "LDO.MI": 56.78,
+  "PRY.MI": 104.1,
   "MONC.MI": 37.58,
   "TEN.MI": 28.02,
   "SRG.MI": 6.158,
   "TRN.MI": 9.34,
-  "A2A.MI": 2.18,
+  "A2A.MI": 2.172,
   "HER.MI": 3.72,
-  "CPR.MI": 7.26,
-  "AMP.MI": 12.56,
+  "CPR.MI": 7.226,
+  "AMP.MI": 12.365,
   "REC.MI": 52.75,
-  "FBK.MI": 21.64,
+  "FBK.MI": 21.53,
   "BMED.MI": 21.34,
   "INW.MI": 7.61,
   "NEXI.MI": 4.208,
@@ -1031,7 +1041,7 @@
   "BMPS.MI": 10.936,
   "BC.MI": 82.14,
   "IG.MI": 9.334,
-  "UNI.MI": 26.54,
+  "UNI.MI": 26.43,
   "LTMC.MI": 29.34,
   "ABP.MI": 5.55,
   "AAT.MI": 1.15,
@@ -1276,7 +1286,7 @@
   "PIA.MI": 2.274,
   "PINF.MI": 1.2,
   "PQ.MI": 2.19,
-  "PIRC.MI": 6.29,
+  "PIRC.MI": 6.275,
   "PMED.MI": 3.98,
   "PLN.MI": 3.92,
   "PLC.MI": 3.07,
@@ -1403,7 +1413,8 @@
    "soglia": 12.39,
    "motivo": "Tranche della regola del contante, settore salute, e reinvestimento dell'incasso di CPR. P/e atteso 14,2. Prezzo corretto 13,8 (17 analisti indicano 14,15), avrei torto sotto 10,8.",
    "data": "2026-12-10",
-   "da": "2026-12-10-meta"
+   "da": "2026-12-10-meta",
+   "esito": "15:01 a 12.365: eseguito"
   }
  ],
  "pagelle": [
