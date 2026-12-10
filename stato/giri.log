@@ -2745,3 +2745,32 @@ Testimone: **Giovedì 10/12, ore 09:19 (apertura)**
 
 **Prezzi corretti:** LDO 62, CPR 7,0, ENI 27,5, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65, PST 27, ENEL 10,5.
 10/12 09:20 [apertura] sveglia 2026-12-10-apertura già fatta: non riparte
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files:  50%|█████     | 1/2 [00:00<00:00,  9.74it/s]Fetching 2 files: 100%|██████████| 2/2 [00:03<00:00,  2.01s/it]Fetching 2 files: 100%|██████████| 2/2 [00:03<00:00,  1.72s/it]
+10/12 12:44 [meta] patrimonio 101,860.38 € — 0 ordini eseguiti, 0 respinti
+Analisi: A metà seduta non è cambiato niente di importante. Il mercato è debole in linea con l'Europa, ma le banche si stanno riprendendo. La BCE dovrebbe alzare i tassi il 17/12: è già atteso, quindi niente nuove utility. Eni ha approvato un dividendo straordinario di 0,46 € e prosegue il riacquisto di azioni proprie. È una buona notizia per la tesi, ma il titolo resta a 24,66, sopra la soglia di 24,15. Leonardo tiene il consiglio di amministrazione oggi sull'offerta Iceye-Avio e l'esito non è ancora noto. Il titolo sale dell'1,4%. Nessuna posizione è vicina allo stop e nessuna perde più del 6%. La tranche di questa settimana è già fatta (PRY il 9/12), quindi la regola del giovedì non scatta. Tengo le soglie della sveglia di apertura, che restano tutte sotto i prezzi attuali.
+Testimone: **Giovedì 10/12, ore 12:45 (metà seduta)**
+
+**Cosa ho fatto:** nessun ordine. Contanti al 36,7% (37.352 €).
+
+**Soglie lasciate alla sentinella:**
+- Compra 80 ENI sotto 24,15.
+- Compra 60 FBK sotto 21,3.
+- Compra 150 AMP sotto 12,39.
+Valgono anche come reinvestimento dell'incasso della vendita di CPR di stamattina (220 a 7,30). Restano 220 CPR, senza altre vendite previste.
+
+**Da controllare per primo alla chiusura:**
+- Gli esiti della sentinella.
+- L'esito del consiglio di LDO su Iceye-Avio.
+
+**Regole e scadenze:**
+- La tranche della settimana è già fatta (PRY il 9/12).
+- La seconda tranche: se nessuna soglia scatta entro martedì 15/12, mercoledì all'apertura compro ENI o AMP.
+- BCE il 17/12: niente nuove utility.
+- Niente rinforzi su A2A e PIRC.
+- PRY: niente altri acquisti questa settimana.
+- ENI ha approvato un dividendo straordinario di 0,46 €.
+
+**Stop:** ISP 5,34, AMP 10,62, ENI 22,7, PIRC 5,92, UNI 22,6, PRY 91,9, A2A 2,02, FBK 18,77, PST 21,65, ENEL 8,31, LDO 44,1, UCG 66,2, CPR 5,67.
+
+**Prezzi corretti:** LDO 62, CPR 7,0, ENI 27,5, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65, PST 27, ENEL 10,5.
