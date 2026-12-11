@@ -1,5 +1,5 @@
 {
- "contanti": 35493.874324000004,
+ "contanti": 34038.671824000005,
  "posizioni": {
   "ISP.MI": {
    "quantita": 1180,
@@ -27,8 +27,8 @@
    "dal": "2026-10-26T11:36"
   },
   "FBK.MI": {
-   "quantita": 190,
-   "prezzo_medio": 20.86,
+   "quantita": 260,
+   "prezzo_medio": 20.830384615384613,
    "dal": "2026-10-27T09:19"
   },
   "PRY.MI": {
@@ -310,6 +310,16 @@
    "prezzo": 12.365,
    "costi": 3.1,
    "motivo": "Tranche della regola del contante, settore salute, e reinvestimento dell'incasso di CPR. P/e atteso 14,2. Prezzo corretto 13,8 (17 analisti indicano 14,15), avrei torto sotto 10,8."
+  },
+  {
+   "id": "2026-12-11-0915-sentinella-FBK.MI-compra",
+   "quando": "2026-12-11T09:15",
+   "azione": "compra",
+   "simbolo": "FBK.MI",
+   "quantita": 70,
+   "prezzo": 20.75,
+   "costi": 2.7,
+   "motivo": "Ritracciamento: -7,7% in 20 giorni. ROE 28%, 16 analisti indicano 27,4. Prezzo corretto 25, avrei torto sotto 18,8. Quantità piccola per tenere la finanza sotto il 20%."
   }
  ],
  "andamento": [
@@ -1019,30 +1029,30 @@
   "SPM.MI": 5.14,
   "STMMI.MI": 37.49,
   "TPRO.MI": 18.27,
-  "ENI.MI": 24.55,
-  "ENEL.MI": 9.988,
-  "ISP.MI": 5.683,
-  "UCG.MI": 79.21,
+  "ENI.MI": 24.12,
+  "ENEL.MI": 9.885,
+  "ISP.MI": 5.554,
+  "UCG.MI": 76.98,
   "STLAM.MI": 2.991,
   "RACE.MI": 371.5,
   "G.MI": 44.58,
   "TIT.MI": 5.554,
-  "PST.MI": 24.03,
+  "PST.MI": 23.58,
   "MB.MI": 26.06,
   "BAMI.MI": 13.655,
   "BPE.MI": 12.248,
-  "LDO.MI": 57.32,
-  "PRY.MI": 102.55,
+  "LDO.MI": 56.71,
+  "PRY.MI": 100.15,
   "MONC.MI": 37.19,
   "TEN.MI": 27.77,
   "SRG.MI": 6.114,
   "TRN.MI": 9.266,
-  "A2A.MI": 2.17,
+  "A2A.MI": 2.15,
   "HER.MI": 3.684,
-  "CPR.MI": 7.15,
-  "AMP.MI": 12.27,
+  "CPR.MI": 7.124,
+  "AMP.MI": 12.16,
   "REC.MI": 52.75,
-  "FBK.MI": 21.21,
+  "FBK.MI": 20.75,
   "BMED.MI": 21.06,
   "INW.MI": 7.72,
   "NEXI.MI": 4.149,
@@ -1051,7 +1061,7 @@
   "BMPS.MI": 10.81,
   "BC.MI": 81.28,
   "IG.MI": 9.246,
-  "UNI.MI": 26.34,
+  "UNI.MI": 25.78,
   "LTMC.MI": 29.08,
   "ABP.MI": 5.55,
   "AAT.MI": 1.15,
@@ -1296,7 +1306,7 @@
   "PIA.MI": 2.242,
   "PINF.MI": 1.2,
   "PQ.MI": 2.2,
-  "PIRC.MI": 6.245,
+  "PIRC.MI": 6.19,
   "PMED.MI": 4.06,
   "PLN.MI": 3.92,
   "PLC.MI": 3.07,
@@ -1413,7 +1423,8 @@
    "soglia": 20.8,
    "motivo": "Ritracciamento: -7,7% in 20 giorni. ROE 28%, 16 analisti indicano 27,4. Prezzo corretto 25, avrei torto sotto 18,8. Quantità piccola per tenere la finanza sotto il 20%.",
    "data": "2026-12-11",
-   "da": "2026-12-11-piano"
+   "da": "2026-12-11-piano",
+   "esito": "09:15 a 20.75: eseguito"
   }
  ],
  "pagelle": [
