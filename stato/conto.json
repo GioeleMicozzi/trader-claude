@@ -1,5 +1,5 @@
 {
- "contanti": 34038.671824000005,
+ "contanti": 32599.885724000003,
  "posizioni": {
   "ISP.MI": {
    "quantita": 1180,
@@ -47,8 +47,8 @@
    "dal": "2026-11-02T09:01"
   },
   "ENI.MI": {
-   "quantita": 300,
-   "prezzo_medio": 25.206666666666667,
+   "quantita": 360,
+   "prezzo_medio": 24.994722222222222,
    "dal": "2026-11-05T17:14"
   },
   "AMP.MI": {
@@ -320,6 +320,16 @@
    "prezzo": 20.75,
    "costi": 2.7,
    "motivo": "Ritracciamento: -7,7% in 20 giorni. ROE 28%, 16 analisti indicano 27,4. Prezzo corretto 25, avrei torto sotto 18,8. Quantità piccola per tenere la finanza sotto il 20%."
+  },
+  {
+   "id": "2026-12-11-0930-sentinella-ENI.MI-compra",
+   "quando": "2026-12-11T09:30",
+   "azione": "compra",
+   "simbolo": "ENI.MI",
+   "quantita": 60,
+   "prezzo": 23.935,
+   "costi": 2.69,
+   "motivo": "Rinforzo sul ritracciamento: -13% dal massimo. P/e atteso 8,3, dividendo 4,4%, 22 analisti indicano 28,35. Prezzo corretto 27,5, avrei torto sotto 22,5. A 24,0 la posizione è a -4,8% dal prezzo medio, quindi dentro la regola del -5%. L'energia salirebbe a circa l'8,7%."
   }
  ],
  "andamento": [
@@ -1034,30 +1044,30 @@
   "SPM.MI": 5.032,
   "STMMI.MI": 36.25,
   "TPRO.MI": 17.58,
-  "ENI.MI": 24.085,
-  "ENEL.MI": 9.901,
-  "ISP.MI": 5.544,
-  "UCG.MI": 76.7,
+  "ENI.MI": 23.935,
+  "ENEL.MI": 9.911,
+  "ISP.MI": 5.535,
+  "UCG.MI": 76.65,
   "STLAM.MI": 3.004,
   "RACE.MI": 369.5,
   "G.MI": 43.76,
   "TIT.MI": 5.457,
-  "PST.MI": 23.56,
+  "PST.MI": 23.59,
   "MB.MI": 25.51,
   "BAMI.MI": 13.285,
   "BPE.MI": 11.886,
-  "LDO.MI": 56.74,
+  "LDO.MI": 56.27,
   "PRY.MI": 100.1,
   "MONC.MI": 36.58,
   "TEN.MI": 27.08,
   "SRG.MI": 6.094,
   "TRN.MI": 9.216,
-  "A2A.MI": 2.15,
+  "A2A.MI": 2.155,
   "HER.MI": 3.662,
-  "CPR.MI": 7.132,
-  "AMP.MI": 12.15,
+  "CPR.MI": 7.12,
+  "AMP.MI": 12.155,
   "REC.MI": 52.75,
-  "FBK.MI": 20.69,
+  "FBK.MI": 20.72,
   "BMED.MI": 20.47,
   "INW.MI": 7.74,
   "NEXI.MI": 4.077,
@@ -1066,7 +1076,7 @@
   "BMPS.MI": 10.578,
   "BC.MI": 80.08,
   "IG.MI": 9.168,
-  "UNI.MI": 25.62,
+  "UNI.MI": 25.61,
   "LTMC.MI": 28.77,
   "ABP.MI": 5.55,
   "AAT.MI": 1.15,
@@ -1311,7 +1321,7 @@
   "PIA.MI": 2.21,
   "PINF.MI": 1.2,
   "PQ.MI": 2.2,
-  "PIRC.MI": 6.19,
+  "PIRC.MI": 6.175,
   "PMED.MI": 4.06,
   "PLN.MI": 3.92,
   "PLC.MI": 3.07,
@@ -1418,7 +1428,8 @@
    "soglia": 24,
    "motivo": "Rinforzo sul ritracciamento: -13% dal massimo. P/e atteso 8,3, dividendo 4,4%, 22 analisti indicano 28,35. Prezzo corretto 27,5, avrei torto sotto 22,5. A 24,0 la posizione è a -4,8% dal prezzo medio, quindi dentro la regola del -5%. L'energia salirebbe a circa l'8,7%.",
    "data": "2026-12-11",
-   "da": "2026-12-11-apertura"
+   "da": "2026-12-11-apertura",
+   "esito": "09:30 a 23.935: eseguito"
   },
   {
    "azione": "vendi",
