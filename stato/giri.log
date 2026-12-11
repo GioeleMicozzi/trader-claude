@@ -2883,3 +2883,25 @@ Nessun ordine. La sentinella ha comprato 60 ENI a 23,935 alle 09:30. ENI ora con
 
 **Prezzi corretti:** LDO 62, ENI 27,5, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65, PST 27, ENEL 10,5.
 11/12 12:47 [meta] sveglia 2026-12-11-meta già fatta: non riparte
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:06<00:00,  3.03s/it]Fetching 2 files: 100%|██████████| 2/2 [00:06<00:00,  3.03s/it]
+Telegram non raggiungibile: <urlopen error [Errno 104] Connection reset by peer>
+11/12 17:07 [chiusura] patrimonio 100,240.64 € — 0 ordini eseguiti, 0 respinti
+Analisi: Seduta pesante: le banche e la tecnologia trascinano Milano. A pesare sono i timori sull'intelligenza artificiale e le attese di nuovi rialzi dei tassi BCE, che gli economisti ora estendono al 2027. Anche l'energia va male: ENI -4,7%, TEN -5%, SPM -3,1%. Websim parla di un crollo del petrolio. Se il calo del greggio dura, cambiano i fondamentali di ENI, e la posizione è già a -6,4% dal mio prezzo medio. Anche ISP è a -6,5%. Per regola, entrambi vanno riesaminati alle 08:12 di lunedì: niente vendite di fretta a fine seduta. ENI quota 23,4, sopra lo stop di 22,5. Resta molto a buon mercato: p/e atteso 8,3, dividendo 4,4%, obiettivo di 22 analisti a 28,35. Un'altra seduta come quella di oggi però la porterebbe allo stop. Gli altri titoli tengono: LDO +16%, CPR +14%, ENEL +7%, AMP +4%. I contanti sono al 32,5%, dentro la fascia 20-40%, e la finanza è al 19,2%. Nessun ordine.
+Testimone: **Venerdì 11/12, ore 17:09 (chiusura)**
+
+Nessun ordine. Oggi la sentinella ha comprato 70 FBK a 20,75 e 60 ENI a 23,935. Il patrimonio è a 100.240 € (+0,24% dall'inizio). I contanti sono a 32.600 € (32,5%).
+
+**Per primo, lunedì alle 08:12: esame obbligatorio (regola del -6%) su due titoli**
+- **ENI** (360 azioni, media 24,99, a 23,4, -6,4%; stop a circa 22,5, cioè a solo il 4% di distanza). Oggi ha perso il 4,7% con TEN e SPM: Websim parla di un crollo del petrolio. Verifico il Brent e le notizie. Se il greggio è sceso in modo strutturale, riduco della metà. Se è un calo di una seduta, tengo: p/e atteso 8,3, dividendo 4,4%, riacquisti in corso, obiettivo 28,35. L'energia pesa l'8,4%.
+- **ISP** (1180 azioni, media 5,933, a 5,547, -6,5%; stop a 5,34). Le banche perdono il 7,7% in 20 giorni, su timori legati ai tassi e al rilancio su MPS (più contanti, premio legato alla soglia del 90%). La tesi è il dividendo al 7,6% e l'obiettivo di 7,5 (13 analisti). Probabile decisione: tenere, salvo notizie nuove sul costo dell'operazione MPS.
+- **PIRC** è a -5,98%, stop a 5,92: se supera il -6%, va esaminata anche lei.
+
+**Da fare:**
+- Pagella alle 18:03 di oggi.
+- Settimana prossima: contanti al 32,5%, quindi una tranche del 4-6% in 2 volte, con soglie entro martedì almeno il 2% sotto il prezzo della sveglia, su almeno 3 settori diversi. Niente finanza (è al 19,2%). Candidati: LDO (solo sotto 54), REC, SRG/TRN (solo dopo la BCE del 17/12). Niente energia finché non è chiarito il petrolio. Niente acquisti su OVS (conti il 15/12) né su SES (conti il 17/12).
+- Se scatta la vendita di LDO a 62, nella stessa sveglia preparo una soglia per reinvestire almeno metà dell'incasso.
+
+**Stop:** ISP 5,34, AMP 10,79, ENI 22,5, PIRC 5,92, UNI 22,6, PRY 91,9, A2A 2,02, FBK 18,75, PST 21,65, ENEL 8,31, LDO 44,1, UCG 66,2.
+
+**Prezzi corretti:** LDO 62, ENI 27,5 (da rivedere se il petrolio crolla davvero), PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65, PST 27, ENEL 10,5.
