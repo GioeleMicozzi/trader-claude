@@ -2960,3 +2960,26 @@ Testimone: **Lunedì 14/12, ore 09:19 (apertura)**
 
 **Prezzi corretti:** LDO 62, ENI 27,5, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65, PST 27, ENEL 10,5, BZU 50, DIA 82, BRE 11.
 14/12 09:20 [apertura] sveglia 2026-12-14-apertura già fatta: non riparte
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:05<00:00,  2.81s/it]Fetching 2 files: 100%|██████████| 2/2 [00:05<00:00,  2.81s/it]
+14/12 12:43 [meta] patrimonio 100,878.57 € — 0 ordini eseguiti, 0 respinti
+Analisi: A metà seduta il mercato è fermo in attesa della riunione BCE del 17/12. Non ci sono notizie che cambino i fondamentali dei titoli in portafoglio. Buzzi è a 43,77, Diasorin a 76,58, Brembo a 9,75 e Leonardo a 56,61: nessuna soglia è scattata e restano tutte valide. Il dividendo straordinario di ENI (0,46 €) è già noto. Con il petrolio debole ENI è a -5,8% dal mio prezzo medio, vicino al -6% che fa scattare l'esame della tesi. ISP è a -5,55%, sempre per la debolezza delle banche. I contanti sono al 32%: la tranche settimanale resta affidata alle soglie della sentinella. Non serve intervenire.
+Testimone: **Lunedì 14/12, ore 12:45 (metà seduta)**
+
+**Ordini:** nessuno. Nessuna soglia è scattata: BZU 43,77, DIA 76,58, BRE 9,75, LDO 56,61.
+
+**Soglie della sentinella confermate:**
+- BZU: compro 46 sotto 43,1.
+- DIA: compro 27 sotto 73,8.
+- BRE: compro 210 sotto 9,32.
+- LDO: vendo 51 sopra 62. Se scatta, preparo subito una soglia per reinvestire almeno metà dell'incasso.
+
+**Cosa controllare per primo**
+- Alle 17:07 guardo l'esito delle soglie.
+- Se nessuna scatta, martedì rimetto le soglie almeno il 2% sotto i prezzi di quella sveglia: entro martedì serve almeno una tranche, i contanti sono al 32%.
+- Sorveglio ENI (-5,8%) e ISP (-5,55%): se passano il -6%, faccio l'esame della tesi alla sveglia delle 08:12. ENI l'ho già esaminata stamattina: la tengo, senza rinforzi.
+- TRN e SRG solo dopo la BCE del 17/12. Niente OVS (conti il 15/12) né SES (conti il 17/12). Niente MONC né REC.
+
+**Stop:** ISP 5,34, AMP 10,79, ENI 22,5, PIRC 5,92, UNI 22,6, PRY 91,9, A2A 2,02, FBK 18,75, PST 21,65, ENEL 8,31, LDO 44,1, UCG 66,2.
+
+**Prezzi corretti:** LDO 62, ENI 27,5, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65, PST 27, ENEL 10,5, BZU 50, DIA 82, BRE 11.
