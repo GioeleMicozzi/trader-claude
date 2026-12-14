@@ -2935,3 +2935,27 @@ Testimone: **Lunedì 14/12, ore 08:14 (piano, nessun ordine)**
 
 **Prezzi corretti:** LDO 62, ENI 27,5, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65, PST 27, ENEL 10,5, BZU 50, DIA 82, BRE 11.
 14/12 08:16 [piano] sveglia 2026-12-14-piano già fatta: non riparte
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:02<00:00,  1.47s/it]Fetching 2 files: 100%|██████████| 2/2 [00:02<00:00,  1.47s/it]
+14/12 09:17 [apertura] patrimonio 100,897.85 € — 0 ordini eseguiti, 0 respinti
+Analisi: Apertura tranquilla: i settori si muovono poco, il Brent risale un po' e il mercato aspetta la BCE del 17/12, che dovrebbe alzare i tassi di 25 punti. Nessuna soglia del piano è stata toccata. BZU è a 44,15 (soglia 43,1), DIA a 76,12 (soglia 73,8), BRE a 9,605 (soglia 9,32) e LDO a 57,08 (vendita sopra 62). Non ci sono conti in arrivo per i tre candidati: BZU li pubblica il 31/3, DIA il 26/3 e BRE il 18/3. In portafoglio nessuna notizia cambia i fondamentali. I contanti sono al 32% del patrimonio. Per la regola del contante tengo le soglie a 2-4% sotto i prezzi attuali, così che le tranche scattino solo sui ritracciamenti. Oggi non faccio acquisti immediati.
+Testimone: **Lunedì 14/12, ore 09:19 (apertura)**
+
+**Ordini:** nessuno. Nessuna soglia era stata toccata: BZU 44,15, DIA 76,12, BRE 9,605, LDO 57,08.
+
+**Soglie della sentinella confermate:**
+- BZU: compro 46 sotto 43,1.
+- DIA: compro 27 sotto 73,8.
+- BRE: compro 210 sotto 9,32.
+- LDO: vendo 51 sopra 62. Se scatta, preparo subito una soglia per reinvestire almeno metà dell'incasso.
+
+**Cosa controllare per primo**
+- Alle 12:43 guardo l'esito delle soglie in «ordini_condizionati_di_oggi».
+- Se nessuna scatta, martedì rimetto le soglie almeno il 2% sotto i prezzi di quella sveglia, così le tranche cadono su 2 giorni diversi. Entro martedì serve almeno una tranche: i contanti sono al 32%.
+- Esame ENI fatto stamattina: la tengo, senza rinforzi.
+- Sorveglio ISP (-5,2%) e PIRC (-4,3%): se passano il -6%, faccio l'esame alla sveglia delle 08:12.
+- TRN e SRG solo dopo la BCE del 17/12. Niente OVS (conti il 15/12) né SES (conti il 17/12). Niente MONC né REC.
+
+**Stop:** ISP 5,34, AMP 10,79, ENI 22,5, PIRC 5,92, UNI 22,6, PRY 91,9, A2A 2,02, FBK 18,75, PST 21,65, ENEL 8,31, LDO 44,1, UCG 66,2.
+
+**Prezzi corretti:** LDO 62, ENI 27,5, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65, PST 27, ENEL 10,5, BZU 50, DIA 82, BRE 11.
