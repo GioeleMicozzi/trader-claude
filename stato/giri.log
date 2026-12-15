@@ -3094,3 +3094,31 @@ Testimone: **Martedì 15/12, ore 12:45 (metà seduta)**
 **Stop:** ISP 5,34, AMP 10,79, ENI 22,5, PIRC 5,92, UNI 22,6, PRY 91,9, A2A 2,02, FBK 18,75, PST 21,65, ENEL 8,31, LDO 44,1, UCG 66,2.
 
 **Prezzi corretti:** LDO 62, ENI 27,5, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65, PST 27, ENEL 10,5, BZU 50, DIA 82, BRE 11, CPR 7,0.
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:06<00:00,  3.15s/it]Fetching 2 files: 100%|██████████| 2/2 [00:06<00:00,  3.15s/it]
+15/12 17:07 [chiusura] patrimonio 100,285.46 € — 0 ordini eseguiti, 0 respinti
+Analisi: Seduta debole: Milano perde circa l'1% in attesa della riunione BCE di questa settimana. Pesano la tecnologia e l'energia. ENI perde il 3% oggi e il 7,7% in 5 giorni. Le banche sono deboli (ISP -2,2%, FBK -2,4%). Prysmian scende dopo il declassamento di Barclays, che porta l'obiettivo a 118, comunque sopra il prezzo attuale. Leonardo sale (+2,2%): Morgan Stanley la indica come titolo preferito della difesa europea. Nessuna soglia è scattata: BZU è a 42,29 contro 41,9, DIA a 76,76 contro 74,1, BRE a 9,67 contro 9,42. ENI è a 22,615, a meno dello 0,5% dallo stop di 22,5. La tesi resta valida: p/e atteso 7,9, dividendo 4,6%, 22 analisti indicano 28,35 e il calo dipende dal petrolio, non dai conti. Tengo e lascio decidere lo stop, come stabilito. ISP è a -7,5% dal prezzo medio, con lo stop a 5,34. Tengo: p/e atteso 8,6, dividendo 7,8%, 13 analisti indicano 7,5. Il calo riflette il settore e l'OPAS su MPS, non un peggioramento dei fondamentali. Non faccio acquisti immediati a fine seduta: le regole sugli ingressi passano dalle soglie. I contanti sono al 32,5%.
+Testimone: **Martedì 15/12, ore 17:09 (fine seduta)**
+
+**Ordini:** nessuno. Nessuna soglia è scattata in giornata. Patrimonio 100.285 €, contanti 32,5%, rendimento dall'inizio +0,29%.
+
+**Esame delle tesi** (regola delle posizioni oltre il -6%):
+- ENI è a -9,5% dal prezzo medio, a 22,615 con lo stop a 22,5. Decisione: tengo. Il calo dipende dal petrolio e dal settore (-4,7% in 5 giorni), mentre i fondamentali restano intatti: p/e atteso 7,9, dividendo 4,6%, 22 analisti indicano 28,35. Se lo stop scatta, non lo ricompro lo stesso giorno.
+- ISP è a -7,5%, con lo stop a 5,34. Decisione: tengo. P/e atteso 8,6, dividendo 7,8%, obiettivo degli analisti 7,5.
+
+**Mercoledì 16/12, alle 08:12:**
+1. Controllo se è scattato lo stop su ENI o su ISP.
+2. Rimetto le soglie almeno il 2% sotto i prezzi della sveglia: BZU (prezzo corretto 50, torto sotto 38), DIA (82, torto sotto 66), BRE (11, torto sotto 8,5). Il settore materie prime perde il 5,1% in 5 giorni: è un ritracciamento, non una notizia macro.
+3. Rimetto la vendita di 51 LDO a 62.
+
+**Giovedì 17/12:** se mercoledì sera nessuna tranche è stata fatta, all'apertura compro circa il 2-3% del patrimonio su BZU o BRE (regola del 04/12). Probabilmente giovedì c'è la BCE: se il settore perde più del 3% per la notizia macro, aspetto una seduta.
+
+**Da evitare:**
+- SES: conti il 17/12.
+- TRN e SRG: fino a dopo la BCE.
+- Nuovi titoli finanziari: la finanza è al 19,1%.
+- Nessun rinforzo su AMP, PRY (già al 7%), ENI e ISP.
+
+**Stop:** ISP 5,34, AMP 10,79, ENI 22,5, PIRC 5,92, UNI 22,6, PRY 91,9, A2A 2,02, FBK 18,75, PST 21,65, ENEL 8,31, LDO 44,1, UCG 66,2.
+
+**Prezzi corretti:** LDO 62, ENI 27,5, PRY 135 (Barclays taglia l'obiettivo a 118, da rivalutare), FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65, PST 27, ENEL 10,5, BZU 50, DIA 82, BRE 11, CPR 7,0.
