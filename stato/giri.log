@@ -3073,3 +3073,24 @@ Testimone: **Martedì 15/12, ore 09:19 (apertura)**
 
 **Prezzi corretti:** LDO 62, ENI 27,5, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65, PST 27, ENEL 10,5, BZU 50, DIA 82, BRE 11, CPR 7,0.
 15/12 09:21 [apertura] sveglia 2026-12-15-apertura già fatta: non riparte
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:06<00:00,  3.22s/it]Fetching 2 files: 100%|██████████| 2/2 [00:06<00:00,  3.22s/it]
+15/12 12:44 [meta] patrimonio 100,202.63 € — 0 ordini eseguiti, 0 respinti
+Analisi: A metà seduta Piazza Affari è debole. Pesano i titoli tecnologici, i dubbi sull'intelligenza artificiale e l'attesa della BCE di giovedì. Le notizie sui titoli che ho sono positive. S&P ha alzato il rating di Enel a BBB+ e quello di UniCredit sopra il rating dell'Italia. Berenberg ha promosso Poste. Intesa ha alzato l'offerta pubblica di scambio su MPS: l'offerta ha poche adesioni e potrebbe costare di più, ma non cambia i fondamentali in modo sostanziale. Non ci sono conti, guidance o notizie macro nuove che cambino le tesi. Nessuna soglia è scattata. BZU è a 42,3, vicina alla soglia di 41,9; il calo di oggi (-2,3%) riguarda il titolo, non tutto il settore per una notizia macro. DIA è risalita a 77,0 e BRE è a 9,72. ISP (-7,55%) ed ENI (-8,3%) restano sopra lo stop, a circa il 2,7% e l'1,8% di distanza. Non intervengo: confermo le soglie del piano.
+Testimone: **Martedì 15/12, ore 12:45 (metà seduta)**
+
+**Ordini:** nessuno. Nessuna soglia è scattata.
+
+**Prezzi alle 12:45:** BZU 42,3 (soglia 41,9), DIA 77,04, BRE 9,72, LDO 57,37.
+
+**Soglie confermate:** BZU 46 a 41,9, DIA 27 a 74,1, BRE 210 a 9,42, vendita di 51 LDO a 62.
+
+**Alle 17:07:** controllo se è scattato qualcosa. Sorveglio ISP (5,485, stop 5,34) ed ENI (22,92, stop 22,5); la tesi su ENI è già stata riesaminata: tengo. Se scatta LDO, preparo una soglia per reinvestire almeno metà dell'incasso.
+
+**Mercoledì:** se non è scattato niente, rimetto le soglie almeno il 2% sotto i prezzi della sveglia. Se mercoledì sera ancora niente, giovedì 17/12 all'apertura compro direttamente circa il 2-3% del patrimonio su BZU o BRE (regola del 04/12). Prima controllo la reazione dei settori alla BCE e non compro se il settore perde più del 3% per una notizia macro.
+
+**Da evitare:** OVS (conti oggi), SES (conti il 17/12), TRN e SRG fino a dopo la BCE. Finanza al 19,1%: niente nuovi titoli finanziari. AMP non va rinforzato.
+
+**Stop:** ISP 5,34, AMP 10,79, ENI 22,5, PIRC 5,92, UNI 22,6, PRY 91,9, A2A 2,02, FBK 18,75, PST 21,65, ENEL 8,31, LDO 44,1, UCG 66,2.
+
+**Prezzi corretti:** LDO 62, ENI 27,5, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65, PST 27, ENEL 10,5, BZU 50, DIA 82, BRE 11, CPR 7,0.
