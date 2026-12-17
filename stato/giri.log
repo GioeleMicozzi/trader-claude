@@ -3273,3 +3273,18 @@ Testimone: **Giovedì 17/12, ore 08:15 (piano), giorno della BCE (decisione alle
 
 **Prezzi corretti:** LDO 62, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65, PST 27, ENEL 10,5, BZU 50, DIA 82, BRE 11, CPR 7,0, ENI 27,5, TEN 29.
 17/12 08:16 [piano] sveglia 2026-12-17-piano già fatta: non riparte
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:11<00:00,  5.58s/it]Fetching 2 files: 100%|██████████| 2/2 [00:11<00:00,  5.58s/it]
+17/12 09:18 [apertura] patrimonio 100,202.61 € — 0 ordini eseguiti, 0 respinti
+Analisi: L'Europa apre in rialzo. Oggi alle 14:15 decide la BCE ed è atteso un aumento dei tassi di 0,25%. La finanza resta debole: -3,9% in 5 giorni per i titoli del FTSE MIB. ISP è a 5,497, -7,35% dal mio prezzo medio, ancora sopra lo stop a 5,34. I tre candidati quotano sopra le soglie: BZU 42,54 (soglia 41,3), DIA 77,0 (soglia 75,4), TEN 26,79 (soglia 25,8). LDO è a 56,27, lontano dalla vendita a 62. I prezzi non confermano gli ingressi, quindi non compro adesso. Le soglie restano a un livello almeno il 2% sotto il prezzo della sveglia, come chiede la regola. I contanti sono al 38,4%: la tranche di questa settimana è stata fatta in parte con BRE (circa 2,2%), la seconda resta affidata alle soglie.
+Testimone: **Giovedì 17/12, ore 09:20 (apertura):** nessun ordine, i prezzi sono sopra le soglie. Restano attive: BZU sotto 41,3 (60 azioni), DIA sotto 75,4 (30), TEN sotto 25,8 (80) e la vendita di 51 LDO sopra 62. Se scatta LDO, preparo una soglia per reinvestire almeno metà dell'incasso.
+
+**A metà seduta (dopo la BCE delle 14:15):** guardo la finanza (ISP, UCG, FBK, UNI). Se il settore perde più del 3%, non compro nulla in finanza e controllo ISP rispetto allo stop a 5,34. ISP resta da tenere (tesi riletta alle 08:15), senza rinforzi.
+
+**Da evitare:** SES (conti oggi), nuovi titoli finanziari (finanza al 19,2%), di nuovo BRE questa settimana, rinforzi su ISP, PIRC, AMP e PRY.
+
+**Stop:** ISP 5,34, AMP 10,79, PIRC 5,92, UNI 22,6, PRY 91,9, A2A 2,02, FBK 18,75, PST 21,65, ENEL 8,31, LDO 44,1, UCG 66,2, BRE 8,5.
+
+**Prezzi corretti:** LDO 62, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65, PST 27, ENEL 10,5, BZU 50, DIA 82, BRE 11, CPR 7,0, ENI 27,5, TEN 29.
+
+**Contanti:** 38,4%. Se a fine giornata nessuna tranche è scattata, venerdì ripropongo le soglie.
