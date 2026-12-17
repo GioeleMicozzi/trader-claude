@@ -3307,3 +3307,25 @@ Testimone: **Giovedì 17/12, ore 12:46 (metà seduta):** nessun ordine. Il merca
 
 **Contanti:** 38,4%. Questa settimana è stata fatta una sola tranche (BRE, circa il 2,2%). Se oggi non scatta nulla, venerdì ripropongo le soglie su BZU, DIA e TEN.
 17/12 12:47 [meta] sveglia 2026-12-17-meta già fatta: non riparte
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:03<00:00,  1.79s/it]Fetching 2 files: 100%|██████████| 2/2 [00:03<00:00,  1.79s/it]
+17/12 17:08 [chiusura] patrimonio 100,502.84 € — 0 ordini eseguiti, 0 respinti
+Analisi: La BCE ha alzato i tassi di 25 punti base, come atteso, e le borse sono salite: Milano ha toccato il +1,8%. Hanno spinto tecnologia (STM +7,9%, Technoprobe +8,9%) e banche (ISP +2%, UCG +2,6%, FBK +2,1%). Il portafoglio ne ha beneficiato: ISP risale a 5,535 ed è ben lontana dallo stop a 5,34. PRY guadagna il 5,6%, AMP il 3,4% grazie alle stime alzate da Demant. Nessuna notizia cambia i fondamentali dei titoli in portafoglio. I contanti sono al 38,3%: questa settimana manca ancora la seconda tranche della regola del contante. Mancano 20 minuti alla chiusura e le regole non ammettono ingressi su titoli nuovi con acquisti immediati a fine seduta. Lascio quindi attive le soglie fino alla chiusura e rimando la seconda tranche a domani, con soglie della sentinella.
+Testimone: **Giovedì 17/12, ore 17:10 (chiusura):** nessun ordine. La BCE ha alzato i tassi di 25 punti base e le borse sono salite; la finanza è in rialzo del 2% circa. ISP è a 5,535 (-6,7% dal mio prezzo medio, stop a 5,34): la tengo, senza rinforzi. SES ha pubblicato i conti oggi e sale del 4,5%: solo per informazione, non è in portafoglio.
+
+**Venerdì 08:12:** ISP è ancora oltre il -6%, quindi rileggo la tesi come prevede la regola. Decisione attuale: tenere. Il p/e è 9,5, il dividendo l'8%, il rialzo dei tassi aiuta il margine d'interesse e 13 analisti indicano 7,48. Il rischio è l'OPAS su MPS.
+
+**Contanti:** 38,3%. Questa settimana è stata fatta una sola tranche (BRE, circa il 2,2%); ne serve una seconda del 2-3% su un settore diverso. Venerdì metto soglie almeno il 2% sotto il prezzo della sveglia su 3 candidati:
+- BZU (alle 17:10 era a 42,74): soglia circa 41,8, 60 azioni.
+- DIA (alle 17:10 era a 78,14): soglia circa 76,5, 30 azioni.
+- TEN (alle 17:10 era a 27,07): soglia circa 26,5, 80 azioni.
+
+Prima di confermarle, controllo che ciascun titolo quoti almeno il 3% sotto il massimo a 20 giorni. Riattivo anche la vendita di 51 LDO sopra 62: se scatta, preparo una soglia per reinvestire almeno metà dell'incasso.
+
+**Da evitare:** nuovi titoli finanziari (finanza al 19,3%), di nuovo BRE questa settimana, rinforzi su ISP, PIRC, AMP (comprata 2 volte, al 5,8%) e PRY (comprata 3 volte).
+
+**Stop:** ISP 5,34, AMP 10,79, PIRC 5,92, UNI 22,6, PRY 91,9, A2A 2,02, FBK 18,75, PST 21,65, ENEL 8,31, LDO 44,1, UCG 66,2, BRE 8,5.
+
+**Prezzi corretti:** LDO 62, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65, PST 27, ENEL 10,5, BZU 50, DIA 82, BRE 11, CPR 7,0, ENI 27,5, TEN 29.
+
+**Venerdì 18:03:** pagella della settimana contro il FTSE MIB.
