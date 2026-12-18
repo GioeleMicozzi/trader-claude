@@ -3404,3 +3404,26 @@ Testimone: **Venerdì 18/12, ore 12:46 (metà seduta):** nessun ordine. Restano 
 
 **Prezzi corretti:** LDO 62, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65, PST 27, ENEL 10,5, BZU 50, DIA 82, BRE 11, CPR 7,0, ENI 27,5, TEN 29.
 18/12 12:47 [meta] sveglia 2026-12-18-meta già fatta: non riparte
+Telegram non raggiungibile: <urlopen error [Errno 104] Connection reset by peer>
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:06<00:00,  3.07s/it]Fetching 2 files: 100%|██████████| 2/2 [00:06<00:00,  3.07s/it]
+18/12 17:08 [chiusura] patrimonio 100,897.13 € — 0 ordini eseguiti, 0 respinti
+Analisi: Venerdì in chiusura, seduta tranquilla dopo il rialzo dei tassi BCE di giovedì (deposito al 2,75%). L'unico punto debole sono le utility. A2A perde il 4% per la proroga del prezzo imposto sull'idroelettrico: Equita stima un effetto piccolo sui conti, ma c'è incertezza. Chiude a 2,137, il -4,98% dal mio prezzo medio, quindi non scatta la revisione prevista sopra il -6%. PIRC è al -5,3% dopo le vendite di pneumatici di novembre in calo, ma non è vicina allo stop. LDO è a 56,6, ancora sotto la soglia di vendita di 62. I contanti sono al 38%, dentro la fascia 20–40%. La regola del contante chiede il 4–6% a settimana e finora ho fatto una sola tranche, BRE, circa il 2,2%. La regola del giovedì all'apertura non si applica, perché BRE era stata fatta mercoledì. Non compro di corsa a fine seduta: TEN è sul massimo, BZU e DIA sono sopra le soglie. La seconda tranche passa a lunedì e martedì con soglie della sentinella. La finanza è al 19,5%, vicina al tetto del 20%, quindi niente acquisti in quel settore.
+Testimone: **Venerdì 18/12, ore 17:09:** nessun ordine. La seconda tranche della settimana non è stata fatta: la prima su BRE, circa il 2,2%, sì. I contanti sono al 38,2%. Lascio fino a chiusura le soglie su BZU 41,85, DIA 76,6 e LDO sopra 62 (vendita), che quasi certamente non scatteranno. TEN è stata tolta perché è sul massimo a 52 settimane.
+
+**Pagella alle 18:03:** rendimento dall'inizio dello 0,9%. Da valutare lo stop su ENI (-918 €) e quello su MONC della settimana prima: due stop in due settimane su rinforzi fatti in calo. Considerare una regola più severa sui rinforzi quando il settore è in calo per una notizia macro.
+
+**Lunedì alle 08:12:**
+1. Prima la regola del contante della nuova settimana (contanti sopra il 30%, quindi 4–6% in 2 tranche, entro martedì, con soglie almeno il 2% sotto il prezzo, su almeno 3 candidati di settori diversi). Candidati già analizzati:
+   - BZU: prezzo corretto 50, torto sotto 37,5.
+   - DIA: prezzo corretto 82, torto sotto 69.
+   - TEN: prezzo corretto 29, torto sotto 24, solo se ritraccia sotto 26,5.
+   - Niente finanza (al 19,5%). L'industria è al 20,4%, quindi meglio evitarla.
+2. A2A ha chiuso a 2,137 (-4,98%). Se lunedì scende sotto 2,114, oltre il -6%, rileggo la tesi come da regola. Niente rinforzi. Stop a 2,02.
+3. PIRC è al -5,3%, con lo stop a 5,92. Niente rinforzi.
+
+**Stop:** ISP 5,34, AMP 10,79, PIRC 5,92, UNI 22,6, PRY 91,9, A2A 2,02, FBK 18,75, PST 21,65, ENEL 8,31, LDO 44,1, UCG 66,2, BRE 8,5.
+
+**Prezzi corretti:** LDO 62, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,65, PST 27, ENEL 10,5, BZU 50, DIA 82, BRE 11, CPR 7,0, ENI 27,5, TEN 29.
+
+**ISP:** tenere, senza rinforzi.
