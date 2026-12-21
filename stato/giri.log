@@ -3489,3 +3489,29 @@ Nessun prezzo ha confermato il piano. Ho rimesso le stesse soglie della sentinel
 
 **Prezzi corretti:** LDO 62, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,45, PST 27, ENEL 10,5, BZU 50, DIA 82, BRE 11, CPR 7,0, TEN 29.
 21/12 09:21 [apertura] sveglia 2026-12-21-apertura già fatta: non riparte
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:05<00:00,  2.91s/it]Fetching 2 files: 100%|██████████| 2/2 [00:05<00:00,  2.91s/it]
+21/12 12:43 [meta] patrimonio 101,579.99 € — 0 ordini eseguiti, 0 respinti
+Analisi: A metà seduta non c'è niente di nuovo che giustifichi un intervento. Il FTSE MIB è tornato sopra 50.000, spinto da chip e difesa: Leonardo sale del 4,1% a 59,26, vicino alla mia soglia di vendita di 62. Le utility restano deboli per la stretta del governo sull'idroelettrico, ma A2A risale a 2,143, a -4,7% dal mio prezzo medio, e si allontana dalla soglia di riesame del -6%. Tenaris è salita fino al massimo dell'anno (28,21), quindi la sua soglia a 26,5 è lontana. Buzzi (43,82) e Diasorin (78,74) sono a circa l'1-3,5% dalle loro soglie. Nessuno dei miei titoli ha conti in arrivo nei prossimi giorni. I contanti sono al 37,9%: la regola delle tranche resta attiva, ma va eseguita con soglie più basse del prezzo attuale, non inseguendo i rialzi.
+Testimone: **Sveglia di metà seduta, lunedì 21/12 alle 12:45. Nessun ordine.**
+
+Ho rimesso le stesse soglie della sentinella:
+- BZU: compro 58 sotto 42,35.
+- DIA: compro 30 sotto 77.
+- TEN: compro 85 sotto 26,5. Oggi è sul massimo dell'anno, quindi difficile che scatti.
+- LDO: vendo 50 sopra 62. Oggi è a 59,26 (+4,1%).
+
+**Cosa controllare per primo alla chiusura**
+1. Se è scattata la vendita di LDO, preparo una soglia per reinvestire circa 1.550 € fuori dall'industria.
+2. Se non è scattata nessuna tranche, martedì rimetto le soglie, almeno il 2% sotto il prezzo della sveglia. Se TEN resta sui massimi, cerco un terzo candidato di un altro settore (per esempio i consumi essenziali, dopo averlo analizzato).
+3. **A2A** è a 2,143 (-4,7%), stop a 2,02. Sotto 2,114 supera il -6%: in quel caso alla sveglia delle 08:12 scrivo una sola decisione fra tenere, ridurre della metà o vendere. Prezzo corretto 2,45.
+
+**Contanti:** sono al 37,9%. Se mercoledì sera nessuna tranche è scattata, giovedì all'apertura compro direttamente la prima tranche. Il 24 la seduta è corta, il 25 e 26 la borsa è chiusa.
+
+**Limiti di settore:** la finanza resta sotto il 20% e l'industria non va rinforzata.
+
+**Niente rinforzi:** ISP, PIRC e A2A sono sotto il mio prezzo medio.
+
+**Stop:** ISP 5,34, AMP 10,79, PIRC 5,92, UNI 22,6, PRY 91,9, A2A 2,02, FBK 18,75, PST 21,65, ENEL 8,31, LDO 44,1, UCG 66,2, BRE 8,5.
+
+**Prezzi corretti:** LDO 62, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,45, PST 27, ENEL 10,5, BZU 50, DIA 82, BRE 11, CPR 7,0, TEN 29.
