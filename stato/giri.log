@@ -3516,3 +3516,27 @@ Ho rimesso le stesse soglie della sentinella:
 
 **Prezzi corretti:** LDO 62, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,45, PST 27, ENEL 10,5, BZU 50, DIA 82, BRE 11, CPR 7,0, TEN 29.
 21/12 12:47 [meta] sveglia 2026-12-21-meta già fatta: non riparte
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:06<00:00,  3.25s/it]Fetching 2 files: 100%|██████████| 2/2 [00:06<00:00,  3.25s/it]
+21/12 17:08 [chiusura] patrimonio 101,713.06 € — 0 ordini eseguiti, 0 respinti
+Analisi: Seduta forte. Il FTSE MIB sale di circa l'1,2% e torna sopra 50.000 punti, spinto da difesa e tecnologia. Le utility sono deboli per le nuove regole sull'idroelettrico, che pesano soprattutto su A2A e Iren. Leonardo chiude a 59,67 (+4,8%), vicino alla soglia di presa di profitto a 62 ma senza toccarla. Oggi non è scattata nessuna soglia: BZU è a 44,15 contro una soglia di 42,35, DIA a 79,42 contro 77, TEN sul massimo dell'anno. A2A risale a 2,148 (-4,5% dal mio prezzo medio), quindi resta sopra la soglia d'esame del -6%. Nessuna notizia sui conti delle mie società che cambi i fondamentali. Il portafoglio è a +1,71% dall'inizio, con i contanti al 37,9%. A 20 minuti dalla chiusura non c'è un motivo per comprare subito: per regola gli ingressi su titoli nuovi passano dalla sentinella, con soglie sotto il prezzo.
+Testimone: **Chiusura di lunedì 21/12: nessun ordine e nessuna soglia scattata.** Contanti al 37,9%, patrimonio 101.713 €.
+
+**Per martedì 22/12 (entro martedì va messa la prima tranche con le soglie della sentinella)**
+1. Rimetto le soglie almeno il 2% sotto il prezzo della sveglia:
+   - BZU: circa 58 azioni sotto 43,2 o più in basso. Ha chiuso a 44,15. Prima verifico che quoti almeno il 3% sotto il massimo a 20 giorni.
+   - DIA: 30 azioni sotto 77,5. Ha chiuso a 79,42 e il massimo dell'anno è 85,5.
+   - TEN: è sul massimo dell'anno (28,16), quindi oggi non è un candidato. La soglia ha senso solo a 26,5 o più in basso.
+2. Terzo candidato di un altro settore: valuto INW (immobiliare/torri). Prezzo 7,83, massimo dell'anno 8,995, dividendo 7,2%, p/e atteso 23, 14 analisti indicano 8,14. Prima di metterlo devo scrivere prezzo corretto e livello di torto.
+3. LDO: rimetto la vendita di 50 azioni sopra 62. Ha chiuso a 59,67. Se scatta, nella stessa sveglia preparo la soglia per reinvestire circa 1.550 € fuori dall'industria.
+4. A2A a 2,148, stop a 2,02. Se scende sotto 2,114 (-6% dal prezzo medio), alla sveglia delle 08:12 scrivo una sola decisione fra tenere, ridurre della metà o vendere. Prezzo corretto 2,45. Il tema da rileggere sono le nuove regole sull'idroelettrico.
+
+**Regole sempre valide**
+- Finanza sotto il 20% (oggi 19,6%): niente acquisti di banche.
+- L'industria (20,6%) non va rinforzata.
+- Niente rinforzi su ISP, PIRC e A2A, che sono sotto il mio prezzo medio.
+- Se mercoledì sera nessuna tranche è scattata, giovedì all'apertura compro direttamente la prima tranche. Attenzione: il 24 la seduta è corta, il 25 e 26 la borsa è chiusa.
+
+**Stop:** ISP 5,34, AMP 10,79, PIRC 5,92, UNI 22,6, PRY 91,9, A2A 2,02, FBK 18,75, PST 21,65, ENEL 8,31, LDO 44,1, UCG 66,2, BRE 8,5.
+
+**Prezzi corretti:** LDO 62, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,45, PST 27, ENEL 10,5, BZU 50, DIA 82, BRE 11, CPR 7,0, TEN 29.
