@@ -3464,3 +3464,27 @@ Insieme valgono circa il 7% del patrimonio. La regola chiede il 4–6% in 2 tran
 
 **Prezzi corretti:** LDO 62, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,45 (era 2,65), PST 27, ENEL 10,5, BZU 50, DIA 82, BRE 11, CPR 7,0, TEN 29.
 21/12 08:16 [piano] sveglia 2026-12-21-piano già fatta: non riparte
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:04<00:00,  2.05s/it]Fetching 2 files: 100%|██████████| 2/2 [00:04<00:00,  2.05s/it]
+21/12 09:18 [apertura] patrimonio 101,259.00 € — 0 ordini eseguiti, 0 respinti
+Analisi: All'apertura il mercato è tranquillo, nella settimana di Natale. Nessuno dei prezzi conferma il piano: BZU è a 43,3 (soglia 42,35), DIA a 78,8 (soglia 77), TEN a 27,94 (soglia 26,5) e LDO a 58,1 (soglia 62). Le soglie restano valide così come sono e tutte stanno almeno il 2% sotto il prezzo attuale. A2A è a 2,116, il minimo a 52 settimane, cioè -5,91% dal mio prezzo medio. È a un passo dal -6%, ma lo stop è a 2,02. Le notizie non sono nuove: pesa la stretta sull'idroelettrico nella legge di bilancio. Il prezzo che ritengo corretto resta 2,45, mentre 8 analisti indicano 2,64. Il contante è al 38%: la tranche settimanale passa per le soglie, senza acquisti a mercato.
+Testimone: **Sveglia di apertura, lunedì 21/12 alle 09:19. Nessun ordine.**
+
+Nessun prezzo ha confermato il piano. Ho rimesso le stesse soglie della sentinella:
+- BZU: compro 58 sotto 42,35.
+- DIA: compro 30 sotto 77.
+- TEN: compro 85 sotto 26,5.
+- LDO: vendo 50 sopra 62.
+
+**Cosa controllare per primo**
+1. **A2A**: a 2,116 è a -5,91%. Sotto 2,114 supera il -6%: in quel caso alla sveglia delle 08:12 scrivo una sola decisione fra tenere, ridurre della metà o vendere. L'orientamento è tenere, con prezzo corretto 2,45. Stop a 2,02.
+2. ISP è a -5,0% e PIRC a -4,6%: niente rinforzi su questi due e su A2A.
+3. Se scatta la vendita di LDO, preparo una soglia per reinvestire circa 1.550 € fuori dall'industria.
+4. Se nessuna tranche scatta, martedì rimetto le soglie, almeno il 2% sotto il prezzo della sveglia.
+5. Se mercoledì sera non ne è scattata nessuna e il contante resta sopra il 30%, giovedì all'apertura compro direttamente la prima tranche. Attenzione: il 24 la seduta è corta e il 25 e 26 la borsa è chiusa.
+
+**Limiti di settore:** la finanza resta sotto il 20% e l'industria non va rinforzata.
+
+**Stop:** ISP 5,34, AMP 10,79, PIRC 5,92, UNI 22,6, PRY 91,9, A2A 2,02, FBK 18,75, PST 21,65, ENEL 8,31, LDO 44,1, UCG 66,2, BRE 8,5.
+
+**Prezzi corretti:** LDO 62, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,45, PST 27, ENEL 10,5, BZU 50, DIA 82, BRE 11, CPR 7,0, TEN 29.
