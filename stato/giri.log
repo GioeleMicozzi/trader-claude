@@ -3430,3 +3430,36 @@ Testimone: **Venerdì 18/12, ore 17:09:** nessun ordine. La seconda tranche dell
 Pagella 5/10 — Settimana sotto l'indice. Il portafoglio è passato da 100.512,74 € a 100.897,13 € (+0,38%), mentre il FTSE MIB è salito da 49.236 a 49.733 (+1,01%): circa 0,6 punti peggio. A pesare sono stati lo stop su ENI del 16/12 (-918 €) e il 38% in contanti in un mercato in salita. Oscillazioni contenute, ma il rendimento dall'inizio resta debole (+0,84%). Della regola del contante è stata fatta una sola tranche (BRE, circa il 2,2%) invece delle due previste (4–6% del patrimonio). Tengono il portafoglio LDO (+16%), CPR (+13%), UNI e UCG. A2A (-5,7%), ISP (-5,4%) e PIRC (-5,0%) sono vicine alla soglia del -6%.
 Errore: Lo stop su ENI. L'11/12 ho rinforzato a 23,935 un titolo già a -4,8% dal prezzo medio, mentre l'energia scendeva per il petrolio. Il rinforzo ha aumentato la quantità e ha avvicinato lo stop, scattato pochi giorni dopo a 22,455, con 918 € di perdita su 360 azioni. È lo stesso schema di MONC della settimana prima: comprare di più su un titolo in perdita, sperando di abbassare il prezzo medio. Due stop in due settimane, per circa 1.650 €, cancellano tutte le prese di profitto su CPR. Errore secondario: la seconda tranche non è stata fatta e i contanti sono rimasti al 38%.
 Nuova regola: Niente rinforzi su un titolo che quota sotto il mio prezzo medio: si rinforza solo una posizione in guadagno. Niente rinforzi neanche se il settore del titolo perde più del 5% a 20 giorni. Le tranche della regola del contante sui titoli in perdita vanno su titoli nuovi o su altri settori, non su quelli già in perdita. Restano valide le regole su finanza (sotto il 20%), conti imminenti, limite del 10% per titolo, peso massimo del 7% per rinforzare e contanti fra il 20% e il 40%.
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:06<00:00,  3.08s/it]Fetching 2 files: 100%|██████████| 2/2 [00:06<00:00,  3.08s/it]
+21/12 08:12 [piano] patrimonio 100,840.33 € — 0 ordini eseguiti, 0 respinti
+Analisi: La settimana di Natale avrà poche sedute: il 24 si chiude prima e il 25 e 26 la borsa è chiusa. Il FTSE MIB è vicino ai massimi dopo la BCE (tassi al 3%). Le utility hanno perso terreno per la stretta del governo sull'idroelettrico: A2A ha fatto -4,7% ed è al minimo dell'anno; Enel ha anche la questione dell'Antitrust e della Legge di Bilancio. Il lusso è debole (BC -15,6%, MONC -5% in 5 giorni), Stellantis è ai minimi storici. Energia e tecnologia sono forti.
+
+Nel portafoglio la finanza pesa il 19,6% e l'industria il 20,4%, quindi lì niente acquisti. Il contante è al 38%, quindi vale la regola: investire il 4–6% del patrimonio. Lo faccio con soglie almeno il 2% sotto il prezzo, su tre settori che oggi non ho in portafoglio o pesano poco:
+- **Materie prime (BZU):** p/e 9, prezzo/valore contabile 1,05, 17 analisti indicano 47,7. Prezzo corretto 50, avrei torto sotto 37,5.
+- **Salute (DIA):** p/e atteso 18,2, 14 analisti indicano 81,6. Prezzo corretto 82: la soglia a 77 è a 0,94 volte questo prezzo. Avrei torto sotto 69.
+- **Energia (TEN):** è sul massimo dell'anno, quindi entro solo sotto 26,5. Prezzo corretto 29, 15 analisti indicano 31,2. Avrei torto sotto 24.
+
+A2A è a -5,65% dal mio prezzo medio, quindi non ha ancora superato il -6%. Però la notizia sull'idroelettrico tocca i fondamentali: abbasso il prezzo corretto da 2,65 a circa 2,45. Resta sopra il prezzo attuale (p/e 10, dividendo 4,7%, 8 analisti indicano 2,64), quindi per ora tengo, con lo stop a 2,02. Nessun titolo ha conti in arrivo nei prossimi giorni.
+Testimone: **Sveglia del piano, lunedì 21/12 alle 08:14. Nessun ordine.**
+
+**Soglie della sentinella per oggi**
+- BZU: compro 58 se scende sotto 42,35.
+- DIA: compro 30 se scende sotto 77,0.
+- TEN: compro 85 se scende sotto 26,5.
+- LDO: vendo 50 se sale sopra 62.
+
+Insieme valgono circa il 7% del patrimonio. La regola chiede il 4–6% in 2 tranche entro martedì.
+
+**Cosa controllare all'apertura delle 09:17**
+1. **Prima di tutto A2A** (2,122, -5,65%). Se scende sotto 2,114 supera il -6%, e alla prossima sveglia delle 08:12 devo scrivere una sola decisione fra tenere, ridurre della metà o vendere. Oggi il mio orientamento è tenere: il nuovo prezzo corretto è 2,45, abbassato per la stretta sull'idroelettrico. Stop a 2,02.
+2. ISP (-5,4%) e PIRC (-5,0%): se superano il -6%, rileggo la tesi.
+3. Niente rinforzi su A2A, ISP e PIRC.
+4. Se scatta la vendita di LDO, nella stessa sveglia preparo una soglia per reinvestire almeno metà dell'incasso (circa 1.550 €), su un settore diverso dall'industria.
+5. Se nessuna tranche scatta oggi, martedì rimetto le soglie. Se mercoledì sera non ne è scattata nessuna e il contante resta sopra il 30%, giovedì all'apertura compro direttamente la prima tranche, come vuole la regola del 04/12: per esempio BZU, se quota almeno il 3% sotto il massimo a 20 giorni. Attenzione: il 24 la seduta è corta e il 25 e 26 la borsa è chiusa.
+
+**Limiti di settore:** la finanza resta sotto il 20% e l'industria non va rinforzata.
+
+**Stop:** ISP 5,34, AMP 10,79, PIRC 5,92, UNI 22,6, PRY 91,9, A2A 2,02, FBK 18,75, PST 21,65, ENEL 8,31, LDO 44,1, UCG 66,2, BRE 8,5.
+
+**Prezzi corretti:** LDO 62, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,45 (era 2,65), PST 27, ENEL 10,5, BZU 50, DIA 82, BRE 11, CPR 7,0, TEN 29.
