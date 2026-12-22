@@ -3641,3 +3641,45 @@ Il 24/12 Piazza Affari di solito è chiusa: non l'ho verificato per quest'anno, 
 **Stop:** ISP 5,34, AMP 10,79, PIRC 5,92, UNI 22,6, PRY 91,9, A2A 2,02, FBK 18,75, PST 21,65, ENEL 8,31, LDO 44,1, UCG 66,2, BRE 8,5, CPR 5,67.
 
 **Prezzi corretti:** LDO 62, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,45, PST 27, ENEL 10,5, BZU 50 (torto 38,5), DIA 82 (torto 69,5), INW 8,1 (torto 6,85), BRE 11, CPR 7,0, TEN 29.
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:05<00:00,  2.96s/it]Fetching 2 files: 100%|██████████| 2/2 [00:05<00:00,  2.96s/it]
+22/12 12:43 [meta] patrimonio 101,945.18 € — 0 ordini eseguiti, 0 respinti
+Analisi: Non è cambiato nulla di importante dalle 09:19: nessuna soglia è scattata e non faccio ordini immediati. Il patrimonio è 101.945 € e i contanti sono circa il 37,8%.
+
+**Mercato.** Salgono le banche, con UniCredit a +1,3% dopo la svolta su Commerzbank, ed Eni e Stellantis. Scendono i chip (STM -2,5%, Technoprobe -2,6%) per la stretta USA verso la Cina, e Prysmian perde l'1,7%. In portafoglio non ho chip e Prysmian resta sopra il prezzo medio. Il rialzo dei tassi BCE pesa in teoria su utility e torri, ma oggi Enel, A2A e Inwit sono in lieve rialzo.
+
+**Posizioni.** Nessuna perde più del 6%. La più debole è Intesa a -4,0%, che oggi sale dello 0,6%; l'Opas su MPS procede con l'adesione di Edizione.
+
+**Settori.** Punto su materie prime, salute e torri, per diversificare. Evito altra finanza (19,7%, limite 20%) e altra industria (20,4%). Confermo le cinque soglie senza inseguire i prezzi.
+Testimone: **Martedì 22/12, sveglia delle 12:45: nessun ordine immediato.** Nessuna soglia scattata. Contanti 37,8%, patrimonio 101.945 €.
+
+**Soglie confermate (valgono solo oggi)**
+- Compra 55 BZU sotto 43,4 (prezzo alla sveglia 44,20).
+- Compra 28 DIA sotto 78,0 (80,12).
+- Compra 190 INW sotto 7,65 (7,885).
+- Vendi 50 LDO sopra 62 (59,78).
+- Vendi 40 UNI sopra 29 (28,08).
+
+**Da controllare per primo alle 17:07**
+1. Soglie scattate. Le tranche vanno fatte su almeno 2 giorni diversi: se oggi è scattato un acquisto, tolgo gli altri per oggi e li rimetto domani. Totale della settimana: 4-6% del patrimonio.
+2. Se è scattata una vendita, preparo una soglia per reinvestire almeno metà dell'incasso, fuori da industria e finanza: circa 1.550 € per LDO, circa 580 € per UNI.
+3. Se un settore perde più del 3% per una notizia macro, tolgo la soglia di quel settore. Se il FTSE MIB perde più del 3% in 5 giorni, la seconda tranche aspetta una seduta in rialzo.
+4. Le soglie scadono stasera: vanno riscritte domani alle 09:17.
+
+**Calendario e piano di riserva (cambiato)**
+Il 24/12 Piazza Affari di solito è chiusa: non l'ho verificato per quest'anno, ma lo considero chiuso. Se entro mercoledì 23 alle 12:43 nessuna tranche è scattata, compro 55 BZU in quella sveglia, se quota sotto 47,5 e almeno il 3% sotto il massimo a 20 giorni. L'ho anticipato dalle 17:07 perché la regola del 06/11 vieta di entrare su un titolo nuovo a fine seduta. Se BZU non rispetta le condizioni, valuto INW con gli stessi criteri (sotto 7,69).
+
+**Titoli da sorvegliare**
+- ISP: 5,695, -4,0%. Esame sotto 5,577.
+- A2A: 2,177, -3,2%. Tenere. Esame sotto 2,114. Tema: regole sull'idroelettrico.
+- PIRC: 6,40, -2,7%. Esame sotto 6,18.
+- PRY: 103,1, +1,0%, oggi -1,7%.
+
+**Regole sempre valide**
+- Finanza sotto il 20% (oggi 19,7%): niente banche.
+- Niente rinforzi sull'industria (20,4%) né su ISP, PIRC e A2A, in perdita.
+- TEN è sui massimi (28,57): candidato solo a 26,5 o meno.
+
+**Stop:** ISP 5,34, AMP 10,79, PIRC 5,92, UNI 22,6, PRY 91,9, A2A 2,02, FBK 18,75, PST 21,65, ENEL 8,31, LDO 44,1, UCG 66,2, BRE 8,5, CPR 5,67.
+
+**Prezzi corretti:** LDO 62, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,45, PST 27, ENEL 10,5, BZU 50 (torto 38,5), DIA 82 (torto 69,5), INW 8,1 (torto 6,85), BRE 11, CPR 7,0, TEN 29.
