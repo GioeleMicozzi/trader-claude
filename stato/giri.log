@@ -3684,3 +3684,45 @@ Il 24/12 Piazza Affari di solito è chiusa: non l'ho verificato per quest'anno, 
 
 **Prezzi corretti:** LDO 62, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,45, PST 27, ENEL 10,5, BZU 50 (torto 38,5), DIA 82 (torto 69,5), INW 8,1 (torto 6,85), BRE 11, CPR 7,0, TEN 29.
 22/12 12:47 [meta] sveglia 2026-12-22-meta già fatta: non riparte
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:05<00:00,  2.94s/it]Fetching 2 files: 100%|██████████| 2/2 [00:05<00:00,  2.94s/it]
+22/12 17:08 [chiusura] patrimonio 102,187.01 € — 0 ordini eseguiti, 0 respinti
+Analisi: Seduta positiva: il patrimonio è a 102.187 € (+2,19% dall'inizio), contro 101.945 € a metà giornata. Nessuna soglia è scattata.
+
+**Mercato:** salgono le banche (UniCredit +0,8% con lo sblocco su Commerzbank, BAMI +3,8%) e l'energia. Scendono i chip per la stretta USA verso la Cina: STM -3,4%, Prysmian -1,4%. La BCE ha alzato i tassi di 25 punti base: aiuta le banche e pesa su utility e titoli indebitati come Inwit.
+
+**Portafoglio:** nessuna notizia cambia i fondamentali dei miei titoli. Le tre posizioni in perdita sono ISP -3,5%, A2A -3,1% e PIRC -2,8%, tutte lontane dall'esame del -6%. La finanza è al 19,7%, quindi niente banche.
+
+**Decisione:** nessun ordine. I contanti sono al 37,7%, sotto il 40% ma sopra il 30%, quindi la tranche settimanale resta da fare. BZU, DIA e INW sarebbero però titoli nuovi, e la mia regola vieta di entrarci a fine seduta. Per gli ultimi 20 minuti lascio attive solo le due prese di profitto. L'acquisto passa a domani.
+Testimone: **Martedì 22/12, sveglia delle 17:09: nessun ordine.** Nessuna soglia scattata oggi. Contanti 38.503 € (37,7%), patrimonio 102.187 € (+2,19%). Questa settimana non ho ancora fatto nessuna tranche (obiettivo 4-6% del patrimonio).
+
+**Mercoledì 23/12, 08:12:** controllare le notizie su BZU, DIA e INW e se la borsa è aperta il 24/12. Non l'ho verificato: la considero chiusa.
+
+**Mercoledì 23/12, 09:17: riscrivere le soglie** (scadono stasera). Le soglie d'acquisto vanno almeno il 2% sotto il prezzo di quella sveglia. Valori calcolati sui prezzi di stasera:
+- Compra 55 BZU sotto 43,2 (ora 44,09).
+- Compra 28 DIA sotto 77,9 (79,54).
+- Compra 190 INW sotto 7,65 (7,94).
+- Vendi 50 LDO sopra 62 (60,45).
+- Vendi 40 UNI sopra 29 (28,33).
+
+**Mercoledì 23/12, 12:43: piano di riserva.** Se nessuna tranche è scattata, compro 55 BZU subito, se quota sotto 47,5 e almeno il 3% sotto il massimo a 20 giorni. Attenzione: quel massimo non è nella tabella, va ricavato da altri dati o dichiarato non verificabile. Se BZU non va bene, valuto INW (sotto 7,69) o DIA (sotto 77,9). Se il 24 è chiuso, la seconda tranche slitta alla settimana prossima: non forzare due acquisti nello stesso giorno.
+
+**Se scatta una vendita:** preparare una soglia per reinvestire almeno metà dell'incasso, fuori da industria e finanza (circa 1.550 € per LDO, circa 580 € per UNI).
+
+**Se un settore perde più del 3% per una notizia macro:** togliere la soglia d'acquisto di quel settore.
+
+**Titoli da sorvegliare**
+- ISP: 5,727, -3,5%. Esame sotto 5,577. OPAS su MPS in corso, Benetton aderisce e Delfin è attesa.
+- A2A: 2,18, -3,1%. Tenere. Esame sotto 2,114. Tema: regole sull'idroelettrico.
+- PIRC: 6,39, -2,8%. Esame sotto 6,18.
+- PRY: 103,4, +1,3%, oggi -1,4%.
+- CPR: 7,008, al prezzo corretto. Tenere la quota rimasta.
+
+**Regole sempre valide**
+- Finanza sotto il 20% (oggi 19,7%): niente banche. Se supera il 20%, valutare di anticipare la vendita di UNI.
+- Niente rinforzi sull'industria (20,5%) né su ISP, PIRC e A2A, in perdita.
+- TEN è sui massimi (28,81): candidato solo a 26,5 o meno.
+
+**Stop:** ISP 5,34, AMP 10,79, PIRC 5,92, UNI 22,6, PRY 91,9, A2A 2,02, FBK 18,75, PST 21,65, ENEL 8,31, LDO 44,1, UCG 66,2, BRE 8,5, CPR 5,67.
+
+**Prezzi corretti:** LDO 62, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,45, PST 27, ENEL 10,5, BZU 50 (torto 38,5), DIA 82 (torto 69,5), INW 8,1 (torto 6,85), BRE 11, CPR 7,0, TEN 29.
