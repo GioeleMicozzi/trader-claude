@@ -3868,3 +3868,49 @@ Testimone: **Mercoledì 23/12, metà seduta delle 12:46: nessun ordine immediato
 **Stop:** ISP 5,34, AMP 10,79, PIRC 5,92, UNI 22,6, PRY 91,9, A2A 2,02, FBK 18,75, PST 21,65, ENEL 8,31, LDO 44,1, UCG 66,2, BRE 8,5, CPR 5,67.
 
 **Prezzi corretti:** LDO 62, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,45, PST 27, ENEL 10,5, BZU 50 (torto 38,5), DIA 82 (torto 69,5), INW 8,1 (torto 6,85), BRE 11, CPR 7,0, TEN 29.
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:06<00:00,  3.12s/it]Fetching 2 files: 100%|██████████| 2/2 [00:06<00:00,  3.12s/it]
+23/12 17:07 [chiusura] patrimonio 102,949.94 € — 0 ordini eseguiti, 0 respinti
+Analisi: Quinta seduta di rialzo per Piazza Affari, con il FTSE MIB sopra 51.000 punti nel primo pomeriggio. Salgono banche, difesa ed energia. Il patrimonio è 102.950 € (+2,95% dall'inizio) e i contanti sono al 38,5%. Con così tanta liquidità il portafoglio segue solo in parte il rally.
+
+Oltre alla vendita di 40 UNI già nota, nessuna soglia è scattata: BZU 44,90, DIA 80,04 e INW 7,92 sono rimaste sopra i livelli d'acquisto, LDO 61,18 e AMP 13,185 sotto quelli di vendita. La tranche settimanale del 4-6% quindi non è stata fatta: è una regola mancata, da recuperare alla prossima seduta. Non la recupero adesso, perché le mie regole vietano gli ingressi su titoli nuovi con acquisti immediati a fine seduta e il mercato è molto tirato a 5 giorni.
+
+Settori: per la prossima tranche guardo a materie prime, salute, torri e nautica, dove il portafoglio è vuoto o leggero. Evito altra finanza (18,7%) e altra industria (20,7%). Sulla BCE, Simkus parla di probabili nuovi rialzi dei tassi, un rischio per utility e titoli indebitati come INW. Nessuna posizione è vicina allo stop né oltre il -6% dal prezzo medio.
+Testimone: **Mercoledì 23/12, chiusura delle 17:09: nessun ordine immediato.** Patrimonio 102.950 € (+2,95%), contanti 39.661 € (38,5%).
+
+**Oggi:** venduti 40 UNI a 29,0 (utile 155 €), ne restano 40. Nessun acquisto scattato. Fino a fine seduta restano attive solo le vendite di 50 LDO sopra 62 e 225 AMP sopra 13,8: controllare se sono scattate.
+
+**Tranche settimanale (4-6%): non fatta.** Da reinvestire anche almeno 580 € della vendita UNI.
+
+**Calendario:** di norma Piazza Affari è chiusa il 24/12 e il 31/12 (i dati non lo confermano). La prossima seduta è quindi probabilmente lunedì 28/12, e la settimana avrebbe solo 3 sedute.
+
+**Prossima seduta, da fare per primo**
+1. **Se il 24/12 è aperta:** vale la regola del giovedì, prima tranche all'apertura. Candidato SL: 55 azioni, circa 2% del patrimonio, se quota fino a 37,5 e non ci sono notizie negative.
+2. **Se riapre il 28/12:** mettere subito queste soglie, circa il 2% sotto i prezzi di oggi, da ricalcolare sui prezzi nuovi:
+   - Compra 55 SL sotto 36,5 (ora 37,22).
+   - Compra 55 BZU sotto 44,0 (44,90).
+   - Compra 28 DIA sotto 78,4 (80,04).
+   - Compra 190 INW sotto 7,75 (7,92).
+   - Vendi 50 LDO sopra 62 e 225 AMP sopra 13,8.
+   - Vendi 115 BRE sopra 11 (10,37).
+3. Distribuire le tranche su almeno 2 giorni. Se i contanti superano il 40% dopo le vendite, la tranche sale all'8-10%, con la prima parte entro martedì 29/12.
+
+**Verifica del 3% sotto il massimo a 20 giorni:** se var5g% o var20g% è circa -3,1% o peggio, la condizione è provata. SL la rispetta (-3,3% in 5 giorni). Per BZU, DIA e INW non è verificabile dai dati.
+
+**Nuova analisi, SL (Sanlorenzo, nautica):** p/e atteso 12, ROE 21%, margine 10%, debito basso, ricavi e utile in crescita dal 2022. 6 analisti indicano 46,55 (45-50,5). Prezzo corretto 43: 14 volte gli utili attesi di circa 3,09 €. Sono più prudente degli analisti per la ciclicità del lusso. Torto sotto 33,5. Conti il 9/3. Prima di comprare cercare notizie che spieghino il calo.
+
+**Titoli da sorvegliare**
+- ISP: 5,794, -2,3%. Esame sotto 5,577. OPAS su MPS: adesioni al 7,33%, Delfin prepara la consegna del 17,6%.
+- A2A: 2,203, -2,1%. Tenere. Esame sotto 2,114. Tema: riforma dell'idroelettrico, che tocca anche ENEL.
+- PIRC: 6,475, -1,5%. Esame sotto 6,18. Goldman è scesa sotto il 5%.
+- PRY: 105,05, +2,9%. Barclays l'ha declassata il 15/12.
+- UNI 29,15 e CPR 7,026: al prezzo corretto, tenere le quote rimaste.
+
+**Regole sempre valide**
+- Finanza sotto il 20% (ora 18,7%): niente banche.
+- Niente rinforzi sull'industria (20,7%) né su ISP, PIRC e A2A, in perdita.
+- TEN è sui massimi (28,89): candidato solo a 26,5 o meno.
+
+**Stop:** ISP 5,34, AMP 10,79, PIRC 5,92, UNI 22,6, PRY 91,9, A2A 2,02, FBK 18,75, PST 21,65, ENEL 8,31, LDO 44,1, UCG 66,2, BRE 8,5, CPR 5,67.
+
+**Prezzi corretti:** LDO 62, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,45, PST 27, ENEL 10,5, BZU 50 (torto 38,5), DIA 82 (torto 69,5), INW 8,1 (torto 6,85), SL 43 (torto 33,5), BRE 11, CPR 7,0, TEN 29.
