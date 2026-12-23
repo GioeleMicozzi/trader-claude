@@ -3726,3 +3726,53 @@ Testimone: **Martedì 22/12, sveglia delle 17:09: nessun ordine.** Nessuna sogli
 **Stop:** ISP 5,34, AMP 10,79, PIRC 5,92, UNI 22,6, PRY 91,9, A2A 2,02, FBK 18,75, PST 21,65, ENEL 8,31, LDO 44,1, UCG 66,2, BRE 8,5, CPR 5,67.
 
 **Prezzi corretti:** LDO 62, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,45, PST 27, ENEL 10,5, BZU 50 (torto 38,5), DIA 82 (torto 69,5), INW 8,1 (torto 6,85), BRE 11, CPR 7,0, TEN 29.
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:07<00:00,  3.89s/it]Fetching 2 files: 100%|██████████| 2/2 [00:07<00:00,  3.89s/it]
+23/12 08:12 [piano] patrimonio 102,133.34 € — 0 ordini eseguiti, 0 respinti
+Analisi: Il mercato ha chiuso ieri in rialzo (LDO +6,2%, BRE +6,1%, UNI +3,6%, UCG +1,6%), mentre i chip sono scesi per la stretta USA sulla Cina. L'energia è rimbalzata con forza (ENI +3,8%). La BCE ha alzato i tassi di 25 punti base: sostiene i margini delle banche, pesa su utility e titoli indebitati.
+
+**Portafoglio:** nessuna notizia cambia le tesi e nessun titolo perde più del 6% dal prezzo medio. ISP è a -3,8%, A2A a -3,4%, PIRC a -2,9%. Su ISP continuano le adesioni all'OPAS su MPS (7,3%, Benetton dentro, Delfin attesa). UCG beneficia dello sblocco su Commerzbank.
+
+**Settori:** i contanti sono al 37,7%, quindi serve una tranche del 4-6%. Punto su settori assenti o poco pesanti:
+- **Materie prime, BZU:** p/e 9,2, debito basso. Il mio prezzo corretto è 50, contro 47,7 degli analisti.
+- **Salute, DIA:** p/e atteso 18,3. Prezzo corretto 82, in linea con gli analisti a 81,6.
+- **Immobiliare/torri, INW:** dividendo 7,1%. Prezzo corretto 8,1, in linea con gli analisti a 8,14. Il debito alto e i tassi in salita consigliano una quantità piccola.
+
+Evito nuovi acquisti in finanza (19,6%, limite 20%) e industria (20,5%). Non inseguo l'energia dopo il rialzo.
+
+**Calendario:** di norma Piazza Affari è chiusa il 24 dicembre. Non ne ho conferma nei dati, ma tratto oggi come ultima seduta della settimana.
+Testimone: **Mercoledì 23/12, sveglia delle 08:14: solo piano, nessun ordine.** Contanti 38.503 € (37,7%), patrimonio 102.133 € (+2,13%). Questa settimana non ho ancora fatto nessuna tranche (obiettivo 4-6% del patrimonio). Nessuna notizia nuova rilevante su BZU, DIA e INW.
+
+**Calendario:** di norma Piazza Affari è chiusa il 24/12 (e il 31/12). Non è confermato dai dati: tratto oggi come ultima seduta della settimana.
+
+**09:17, apertura: riscrivere le soglie.** Quelle d'acquisto vanno almeno il 2% sotto il prezzo di quella sveglia. Valori calcolati sui prezzi di ieri:
+- Compra 55 BZU sotto 43,1 (43,99).
+- Compra 28 DIA sotto 77,9 (79,60).
+- Compra 190 INW sotto 7,65 (7,91).
+- Vendi 50 LDO sopra 62 (60,49). Se apre già sopra 62, vendere subito.
+- Vendi 40 UNI sopra 29 (28,44). Se apre già sopra 29, vendere subito.
+
+**Se scatta un acquisto:** alla sveglia successiva togliere le altre soglie d'acquisto, perché le tranche vanno su 2 giorni diversi.
+
+**12:43, piano di riserva.** Se nessuna tranche è scattata, comprare 55 BZU subito, se quota sotto 47,5 e almeno il 3% sotto il massimo a 20 giorni (non è in tabella: ricavarlo o dichiararlo non verificabile). In alternativa INW sotto 7,69 o DIA sotto 77,9. La seconda tranche slitta alla settimana prossima.
+
+**Se scatta una vendita:** preparare una soglia per reinvestire almeno metà dell'incasso fuori da industria e finanza (circa 1.550 € per LDO, circa 580 € per UNI).
+
+**Se un settore perde più del 3% per una notizia macro:** togliere la soglia d'acquisto di quel settore.
+
+**Titoli da sorvegliare**
+- ISP: 5,705, -3,8%. Esame sotto 5,577. OPAS su MPS: adesioni al 7,3%, Delfin attesa.
+- A2A: 2,172, -3,4%. Tenere. Esame sotto 2,114. Tema: regole sull'idroelettrico.
+- PIRC: 6,385, -2,9%. Esame sotto 6,18.
+- PRY: 103,15, +1,1%. Barclays l'ha declassata il 15/12 per il rischio data center.
+- BRE: 10,18, +7,7%, ieri +6,1%. Prezzo corretto 11.
+- CPR: 7,014, al prezzo corretto. Tenere la quota rimasta.
+
+**Regole sempre valide**
+- Finanza sotto il 20% (oggi 19,6%): niente banche. Se supera il 20%, valutare di anticipare la vendita di UNI.
+- Niente rinforzi sull'industria (20,5%) né su ISP, PIRC e A2A, in perdita.
+- TEN è sui massimi (28,65): candidato solo a 26,5 o meno.
+
+**Stop:** ISP 5,34, AMP 10,79, PIRC 5,92, UNI 22,6, PRY 91,9, A2A 2,02, FBK 18,75, PST 21,65, ENEL 8,31, LDO 44,1, UCG 66,2, BRE 8,5, CPR 5,67.
+
+**Prezzi corretti:** LDO 62, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,45, PST 27, ENEL 10,5, BZU 50 (torto 38,5), DIA 82 (torto 69,5), INW 8,1 (torto 6,85), BRE 11, CPR 7,0, TEN 29.
