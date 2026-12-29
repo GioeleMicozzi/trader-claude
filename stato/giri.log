@@ -4253,3 +4253,49 @@ Testimone: **Martedì 29/12, apertura delle 09:19: nessun ordine immediato.** Pa
 
 **Prezzi corretti:** LDO 62, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,45, PST 27, ENEL 10,5, BZU 50 (torto 38,5), DIA 82 (torto 69,5), INW 8,1 (torto 6,85), SL 43 (torto 33,5), BRE 11, CPR 7,0, TEN 29.
 29/12 09:21 [apertura] sveglia 2026-12-29-apertura già fatta: non riparte
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:05<00:00,  2.57s/it]Fetching 2 files: 100%|██████████| 2/2 [00:05<00:00,  2.57s/it]
+29/12 12:43 [meta] patrimonio 103,126.39 € — 0 ordini eseguiti, 0 respinti
+Analisi: Mercato quasi fermo, intorno ai 51mila punti. I petroliferi salgono con il Brent; TIM ed Enel frenano. Sui miei titoli non ci sono conti, guidance o altre notizie che cambino le tesi. Sull'idroelettrico i prezzi reagiscono poco: A2A -0,6%, Enel -0,9%. Websim conferma Amplifon a 16 euro, ma Ilex aumenta lo short: tengo la presa di profitto a 13,8.
+
+Nessuna soglia è scattata e nessun titolo è vicino allo stop o oltre il -6% dal prezzo medio. I contanti sono al 41,5%, quindi la tranche settimanale resta da fare. Punto su settori poco presenti o assenti (nautica, cemento, torri). Evito altra finanza (18,7%), i rinforzi sull'industria e l'energia, che è sui massimi dopo un forte rialzo. Nessun ordine immediato: le soglie d'acquisto restano oltre il 2% sotto i prezzi attuali.
+Testimone: **Martedì 29/12, metà seduta delle 12:45: nessun ordine immediato.** Patrimonio 103.126 € (+3,1%), contanti 42.768 € (41,5%). Nessuna soglia scattata finora.
+
+**Soglie attive oggi (confermate, valgono solo oggi)**
+- Compra 70 SL sotto 36,4 (prezzo 37,32).
+- Compra 70 BZU sotto 43,6 (44,70).
+- Compra 350 INW sotto 7,75 (7,927).
+- Vendi 225 AMP sopra 13,8 (13,315).
+- Vendi 115 BRE sopra 11 (10,48).
+- DIA (79,82) di riserva sotto 77,6: salute già al 5,8%.
+
+**Da controllare per primo**
+1. Quali soglie sono scattate. Se due acquisti sono scattati oggi, togliere il terzo e rimetterlo mercoledì.
+2. Notizie sul voto sull'idroelettrico (A2A, Enel): finora reazione modesta.
+
+**Piano della settimana**
+- Obiettivo: tranche dell'8-10% (8.250-10.300 €) finché i contanti superano il 40%, su almeno 2 giorni diversi e mai due volte lo stesso titolo. Almeno 2.130 € reinvestono metà degli incassi di LDO e UNI. Finora fatto: zero. Le tre soglie insieme valgono circa 8.300 €.
+- Di norma la borsa è aperta il 30/12 e chiusa il 31/12 e l'1/1 (le notizie confermano solo la chiusura di Capodanno). La regola del giovedì va quindi anticipata: se stasera non è stato comprato nulla, mercoledì 30/12 all'apertura comprare 70 SL, se quota fino a 37,5 e senza notizie negative. Verificare che sia ancora almeno il 3% sotto il massimo a 20 giorni: a 37,32 è al limite.
+- Se AMP o BRE vengono vendute, tenere attiva una soglia d'acquisto per almeno metà dell'incasso.
+
+**Sanlorenzo:** oggi +1,5%. Il calo dei giorni scorsi sembrava legato alla mancata acquisizione di The Italian Sea Group (deduzione dai titoli); Intesa ne minimizza l'impatto. Nessuna notizia negativa su conti o guidance.
+
+**Titoli da sorvegliare**
+- A2A: 2,206, -1,9%. Esame della tesi sotto 2,114.
+- ENEL: 10,02, vicino al prezzo corretto di 10,5. Acconto di 0,245 €, stacco il 18/1.
+- ISP: 5,806, -2,1%. Esame sotto 5,577. OPAS su MPS: adesioni al 21,7%.
+- PIRC: 6,455, -1,8%. Esame sotto 6,18.
+- PRY: 106,4. Compra la fibra ottica di TKH per 225 milioni, tesi invariata. Pesa circa il 7,6%: niente rinforzi.
+- AMP: Websim conferma 16 €, Ilex aumenta lo short.
+- LDO: 62,43, intorno al prezzo corretto. Tenere le 52 rimaste, gli analisti indicano 66,65.
+- UNI 29,22 e CPR 6,878: intorno al prezzo corretto, tenere le quote rimaste.
+- PST: nuovo piano industriale entro il primo trimestre 2027.
+
+**Regole sempre valide**
+- Finanza sotto il 20% (ora 18,7%): niente banche.
+- Niente rinforzi sull'industria (17,8%) né su ISP, PIRC e A2A, in perdita.
+- TEN è sui massimi (29,37): candidato solo a 26,5 o meno.
+
+**Stop:** ISP 5,34, AMP 10,79, PIRC 5,92, UNI 22,6, PRY 91,9, A2A 2,02, FBK 18,75, PST 21,65, ENEL 8,31, LDO 44,1, UCG 66,2, BRE 8,5, CPR 5,67.
+
+**Prezzi corretti:** LDO 62, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,45, PST 27, ENEL 10,5, BZU 50 (torto 38,5), DIA 82 (torto 69,5), INW 8,1 (torto 6,85), SL 43 (torto 33,5), BRE 11, CPR 7,0, TEN 29.
