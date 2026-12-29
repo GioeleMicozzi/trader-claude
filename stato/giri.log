@@ -4144,3 +4144,61 @@ Testimone: **Lunedì 28/12, chiusura (17:09): nessun ordine immediato.** Patrimo
 **Prezzi corretti:** LDO 62, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,45, PST 27, ENEL 10,5, BZU 50 (torto 38,5), DIA 82 (torto 69,5), INW 8,1 (torto 6,85), SL 43 (torto 33,5), BRE 11, CPR 7,0, TEN 29.
 28/12 17:11 [chiusura] sveglia 2026-12-28-chiusura già fatta: non riparte
 28/12 18:53 nessuna sveglia prevista a quest'ora: non parte
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files:  50%|█████     | 1/2 [00:00<00:00,  9.57it/s]Fetching 2 files: 100%|██████████| 2/2 [00:05<00:00,  3.29s/it]Fetching 2 files: 100%|██████████| 2/2 [00:05<00:00,  2.81s/it]
+29/12 08:13 [piano] patrimonio 103,196.92 € — 0 ordini eseguiti, 0 respinti
+Analisi: Il rally di fine anno continua con scambi sottili: lunedì il FTSE MIB era a +0,40%, a 51.396 punti, nonostante l'attacco Usa a Cuba e la stretta sui chip. A 20 giorni i settori più forti sono industria, salute, energia e tecnologia. Molti titoli sono vicini ai massimi, quindi non rincorro i prezzi e uso soglie circa il 2% sotto la chiusura.
+
+**Sanlorenzo:** la spiegazione più probabile del calo del 4,5% in 5 giorni è la mancata acquisizione di The Italian Sea Group, di cui Intesa minimizza l'impatto. È una mia deduzione dai titoli. Non vedo notizie che peggiorino conti o guidance, quindi la tesi regge: p/e atteso 11,6, ROE 21%, utile in crescita da 74 a 107 milioni fra 2022 e 2025. Il mio prezzo corretto è 43, sotto il 46,55 dei 6 analisti perché peso di più la ciclicità della nautica.
+
+**Dove punto:** tre settori poco o per nulla presenti in portafoglio.
+- Nautica, con SL.
+- Materiali da costruzione, con BZU: p/e 9,3, prezzo corretto 50 contro 47,74 degli analisti, per utili stabili sopra 900 milioni e poco debito.
+- Torri, con INW: dividendo 7%, prezzo corretto 8,1, in linea con gli analisti. Il margine è più sottile.
+
+**Cosa evito:**
+- Banche: la finanza pesa già il 18,7%.
+- Nuovi acquisti nell'industria, che pesa il 17,8%.
+- Energia: TEN è sui massimi.
+
+**Portafoglio:** nessuna posizione perde più del 6%. Per A2A ed Enel c'è da seguire il voto sull'idroelettrico. Prysmian compra la fibra ottica di TKH per 225 milioni: operazione piccola, tesi invariata.
+Testimone: **Martedì 29/12, piano delle 08:15: nessun ordine, borsa chiusa.** Patrimonio 103.197 € (+3,2%), contanti 42.768 € (41,4%). Nessuna soglia è scattata lunedì dopo le 17:09.
+
+**Da controllare per primo all'apertura**
+1. Prezzi e soglie: se un titolo apre già sotto la soglia, verificare che non ci siano notizie negative prima di comprare.
+2. Notizie sul voto sull'idroelettrico (A2A, Enel).
+
+**Soglie da rimettere** (ricalcolare solo se i prezzi cambiano molto)
+- Compra 70 SL sotto 36,0 (chiusura 36,76).
+- Compra 70 BZU sotto 43,6 (44,54).
+- Compra 350 INW sotto 7,75 (7,91).
+- Vendi 225 AMP sopra 13,8 (13,3).
+- Vendi 115 BRE sopra 11 (10,42).
+- DIA (79,88) resta di riserva sotto 77,6: salute già al 5,8%.
+
+**Sanlorenzo, controllo fatto:** il calo sembra legato alla mancata acquisizione di The Italian Sea Group (deduzione dai titoli); Intesa ne minimizza l'impatto. Nessuna notizia negativa su conti o guidance: resta il primo candidato.
+
+**Piano della settimana**
+- Obiettivo: tranche dell'8-10% (8.250-10.300 €) finché i contanti superano il 40%, su almeno 2 giorni diversi e mai due volte lo stesso titolo. Almeno 2.130 € reinvestono metà degli incassi di LDO e UNI. Finora fatto: zero. Le tre soglie insieme valgono circa 8.300 €. Se ne scattano due oggi, togliere la terza e rimetterla mercoledì.
+- Di norma la borsa è chiusa il 31/12 e l'1/1 (non confermato dai dati). La regola del giovedì va quindi anticipata: se martedì sera non è stato comprato nulla, mercoledì 30/12 all'apertura comprare 70 SL, se quota fino a 37,5 e senza notizie negative.
+- Se AMP o BRE vengono vendute, tenere attiva una soglia d'acquisto per almeno metà dell'incasso.
+
+**Titoli da sorvegliare**
+- A2A: 2,219, -1,3%. Voto sull'idroelettrico da chiarire. Esame della tesi sotto 2,114.
+- ENEL: 10,116, vicino al prezzo corretto di 10,5. Acconto di 0,245 €, stacco il 18/1.
+- ISP: 5,805, -2,2%. Esame sotto 5,577. OPAS su MPS: adesioni al 21,7%.
+- PIRC: 6,455, -1,8%. Esame sotto 6,18.
+- PRY: 106,15. Compra la fibra ottica di TKH per 225 milioni, tesi invariata. Pesa circa il 7,6%: niente rinforzi.
+- LDO: 62,34, al prezzo corretto. Tenere le 52 rimaste, gli analisti indicano 66,65.
+- UNI 29,45 e CPR 6,884: intorno al prezzo corretto, tenere le quote rimaste.
+- AMP: Ilex aumenta lo short, tesi invariata.
+- PST: nuovo piano industriale entro il primo trimestre 2027.
+
+**Regole sempre valide**
+- Finanza sotto il 20% (ora 18,7%): niente banche.
+- Niente rinforzi sull'industria (17,8%) né su ISP, PIRC e A2A, in perdita.
+- TEN è sui massimi (29,18): candidato solo a 26,5 o meno.
+
+**Stop:** ISP 5,34, AMP 10,79, PIRC 5,92, UNI 22,6, PRY 91,9, A2A 2,02, FBK 18,75, PST 21,65, ENEL 8,31, LDO 44,1, UCG 66,2, BRE 8,5, CPR 5,67.
+
+**Prezzi corretti:** LDO 62, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,45, PST 27, ENEL 10,5, BZU 50 (torto 38,5), DIA 82 (torto 69,5), INW 8,1 (torto 6,85), SL 43 (torto 33,5), BRE 11, CPR 7,0, TEN 29.
