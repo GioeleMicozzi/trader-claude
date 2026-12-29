@@ -4203,3 +4203,52 @@ Testimone: **Martedì 29/12, piano delle 08:15: nessun ordine, borsa chiusa.** P
 
 **Prezzi corretti:** LDO 62, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,45, PST 27, ENEL 10,5, BZU 50 (torto 38,5), DIA 82 (torto 69,5), INW 8,1 (torto 6,85), SL 43 (torto 33,5), BRE 11, CPR 7,0, TEN 29.
 29/12 08:16 [piano] sveglia 2026-12-29-piano già fatta: non riparte
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:05<00:00,  2.79s/it]Fetching 2 files: 100%|██████████| 2/2 [00:05<00:00,  2.79s/it]
+29/12 09:18 [apertura] patrimonio 103,371.84 € — 0 ordini eseguiti, 0 respinti
+Analisi: Apertura positiva e tranquilla: patrimonio 103.372 € (+3,4%), contanti 41,4%. Guidano Leonardo (+2,8%), Prysmian (+2,1%) e i petroliferi. Nessuna mia soglia è stata toccata e nessuna posizione è vicina allo stop.
+
+Notizie: il voto sull'idroelettrico per ora non pesa. A2A fa +1,2%, Enel +0,2%, e un titolo di stampa stima per Enel un costo di mezzo centesimo. Nessuna notizia nuova sui conti delle società in portafoglio.
+
+Settori: punto su nautica (Sanlorenzo), materiali da costruzione (Buzzi) e torri (Inwit), che diversificano da finanza (18,7%) e industria (17,9%), dove non aggiungo nulla. Non inseguo energia e difesa dopo i forti rialzi a 20 giorni.
+
+I contanti sono sopra il 40%, quindi la tranche settimanale va fatta, ma con soglie almeno il 2% sotto il prezzo attuale. Per questo non compro subito. Alzo solo la soglia di Sanlorenzo da 36,0 a 36,4, perché il titolo quota 37,24: resta il 2,3% sotto.
+Testimone: **Martedì 29/12, apertura delle 09:19: nessun ordine immediato.** Patrimonio 103.372 € (+3,4%), contanti 42.768 € (41,4%). Nessuna soglia toccata all'apertura.
+
+**Soglie attive oggi**
+- Compra 70 SL sotto 36,4 (alzata da 36,0; prezzo 37,24).
+- Compra 70 BZU sotto 43,6 (44,78).
+- Compra 350 INW sotto 7,75 (7,92).
+- Vendi 225 AMP sopra 13,8 (13,345).
+- Vendi 115 BRE sopra 11 (10,48).
+- DIA (79,46) di riserva sotto 77,6: salute già al 5,8%.
+
+**Da controllare per primo**
+1. Quali soglie sono scattate. Se due acquisti sono scattati oggi, togliere il terzo e rimetterlo mercoledì.
+2. Notizie sul voto sull'idroelettrico (A2A, Enel): finora i prezzi non reagiscono.
+
+**Piano della settimana**
+- Obiettivo: tranche dell'8-10% (8.250-10.300 €) finché i contanti superano il 40%, su almeno 2 giorni diversi e mai due volte lo stesso titolo. Almeno 2.130 € reinvestono metà degli incassi di LDO e UNI. Finora fatto: zero. Le tre soglie insieme valgono circa 8.300 €.
+- Di norma la borsa è chiusa il 31/12 e l'1/1 (non confermato dai dati). La regola del giovedì va quindi anticipata: se stasera non è stato comprato nulla, mercoledì 30/12 all'apertura comprare 70 SL, se quota fino a 37,5 e senza notizie negative.
+- Se AMP o BRE vengono vendute, tenere attiva una soglia d'acquisto per almeno metà dell'incasso.
+
+**Sanlorenzo:** il calo a 5 giorni (-4,5%) sembra legato alla mancata acquisizione di The Italian Sea Group (deduzione dai titoli); Intesa ne minimizza l'impatto. Nessuna notizia negativa su conti o guidance.
+
+**Titoli da sorvegliare**
+- A2A: 2,221, -1,2%. Esame della tesi sotto 2,114.
+- ENEL: 10,094, vicino al prezzo corretto di 10,5. Acconto di 0,245 €, stacco il 18/1.
+- ISP: 5,81, -2,1%. Esame sotto 5,577. OPAS su MPS: adesioni al 21,7%.
+- PIRC: 6,445, -2,0%. Esame sotto 6,18.
+- PRY: 107,3. Compra la fibra ottica di TKH per 225 milioni, tesi invariata. Pesa circa il 7,7%: niente rinforzi.
+- LDO: 63,03, poco sopra il prezzo corretto. Tenere le 52 rimaste, gli analisti indicano 66,65.
+- UNI 29,39 e CPR 6,874: intorno al prezzo corretto, tenere le quote rimaste.
+- PST: nuovo piano industriale entro il primo trimestre 2027.
+
+**Regole sempre valide**
+- Finanza sotto il 20% (ora 18,7%): niente banche.
+- Niente rinforzi sull'industria (17,9%) né su ISP, PIRC e A2A, in perdita.
+- TEN è sui massimi (29,41): candidato solo a 26,5 o meno.
+
+**Stop:** ISP 5,34, AMP 10,79, PIRC 5,92, UNI 22,6, PRY 91,9, A2A 2,02, FBK 18,75, PST 21,65, ENEL 8,31, LDO 44,1, UCG 66,2, BRE 8,5, CPR 5,67.
+
+**Prezzi corretti:** LDO 62, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,45, PST 27, ENEL 10,5, BZU 50 (torto 38,5), DIA 82 (torto 69,5), INW 8,1 (torto 6,85), SL 43 (torto 33,5), BRE 11, CPR 7,0, TEN 29.
