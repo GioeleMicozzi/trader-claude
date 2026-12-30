@@ -4403,3 +4403,47 @@ Testimone: **Mercoledì 30/12, piano delle 08:15: nessun ordine eseguito, borsa 
 
 **Prezzi corretti:** LDO 62, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,45, PST 27, ENEL 10,5, BZU 50 (torto 38,5), DIA 82 (torto 69,5), INW 8,1 (torto 6,85), SL 43 (torto 33,5), BRE 11, CPR 7,0, TEN 29.
 30/12 08:16 [piano] sveglia 2026-12-30-piano già fatta: non riparte
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files: 100%|██████████| 2/2 [00:06<00:00,  3.31s/it]Fetching 2 files: 100%|██████████| 2/2 [00:06<00:00,  3.31s/it]
+30/12 09:18 [apertura] patrimonio 103,346.70 € — 1 ordini eseguiti, 0 respinti
+Analisi: Mercato tonico: il FTSE MIB viene da sette rialzi consecutivi. Oggi guidano banche e petroliferi. Le notizie parlano di «ultima campanella dell'anno», quindi oggi dovrebbe essere l'ultima seduta del 2026 e la tranche prevista per giovedì va fatta adesso. Nessuna notizia cambia i fondamentali dei titoli in portafoglio. A2A (-1,8%), PIRC (-2,2%) e ISP (-1,2%) sono lontane dalla soglia di esame.
+
+Settori: punto sui consumi non essenziali con Sanlorenzo, perché pesano solo il 5% e il titolo è sceso mentre il mercato saliva. Con una soglia punto anche sulle materie prime. Evito nuova finanza (18,8%, limite 20%), l'industria (17,7%) e l'energia, che è sui massimi dopo il rialzo del petrolio.
+
+Sanlorenzo quota 37,2, sotto il limite di 37,8 fissato nel piano. È circa il 4,6% sotto il livello di 38,98 di pochi giorni fa. Prezzo corretto 43, pari a circa 13,8 volte gli utili attesi: è giustificato da ROE del 21%, utile salito da 74 a 107 milioni in tre anni e debito basso. Gli analisti indicano 46,55 perché contano sulla crescita. Sto più basso perché i ricavi ora crescono solo del 2,4% e il lusso è debole. Avrei torto sotto 33,5. I prossimi conti sono il 9 marzo.
+  compra 70 SL.MI a 37.2 — Prima tranche della regola del contante (contanti al 41,4%), anticipata perché oggi dovrebbe essere l'ultima seduta della settimana. Quota 37,2, sotto il limite di 37,8 del piano, più del 3% sotto il massimo recente e a 0,87 volte il mio prezzo corretto di 43. P/e atteso 11,9, ROE 21%. Avrei torto sotto 33,5. Peso circa il 2,5%.
+Testimone: **Mercoledì 30/12, apertura delle 09:19.** Patrimonio 103.351 € (+3,35%), contanti 42.768 € (41,4%) prima dell'ordine.
+
+**Fatto:** ordinato l'acquisto di 70 SL a circa 37,2 (circa 2.608 € con i costi). Se eseguito, i contanti scendono a circa 40.160 € (38,9%) e i consumi non essenziali salgono a circa il 7,6%.
+
+**Da controllare per primo**
+1. SL è in portafoglio? Se l'ordine è stato respinto, leggere il motivo e riprovare solo fino a 37,8.
+2. È scattata una soglia? Attive oggi: compra 70 BZU sotto 43,4, vendi 225 AMP sopra 13,8, vendi 115 BRE sopra 11. INW è stata tolta apposta: massimo 2 tranche oggi.
+3. Se AMP o BRE vengono vendute, tenere una soglia d'acquisto per almeno metà dell'incasso.
+4. Se non cambia nulla, nessun altro ordine oggi: riscrivere solo le soglie ancora valide.
+
+**Calendario:** oggi dovrebbe essere l'ultima seduta dell'anno (titolo «Ultima campanella dell'anno»). La prossima sarebbe lunedì 4/1. Il 31/12 va verificato se arriva una sveglia.
+
+**Settimana del 4/1**
+- Prima tranche entro martedì 5/1, con soglie almeno il 2% sotto il prezzo, su almeno 3 candidati di settori diversi e almeno 2 giorni.
+- Contanti sopra il 40%: tranche dell'8-10% del patrimonio. Fra 30% e 40%: 4-6%. Se SL è stata eseguita vale la seconda.
+- Candidati: BZU (44,91), INW (7,93, soglia 7,7), DIA (80,26, soglia 77,6; salute già al 5,8%). TEN è sui massimi (29,59): solo a 26,5 o meno.
+- SL non si ricompra questa settimana. In seguito, rinforzi solo se è in guadagno.
+
+**Titoli da sorvegliare**
+- A2A: 2,209, -1,8%. Esame della tesi sotto 2,114. Seguire il voto sull'idroelettrico.
+- PIRC: 6,43, -2,2%. Esame sotto 6,18.
+- ISP: 5,865, -1,2%. Esame sotto 5,577. OPAS su MPS: adesioni al 21,7%.
+- SL: esame sotto circa 34,97.
+- ENEL: 10,068. Acconto di 0,245 €, stacco il 18/1.
+- PRY: 106, pesa circa il 7,6%: niente rinforzi.
+- PST: 24,81. Nuovo piano industriale entro il primo trimestre 2027.
+- LDO (62,62), UNI (29,42) e CPR (6,888) sono intorno al prezzo corretto: tenere le quote rimaste.
+
+**Regole sempre valide**
+- Finanza sotto il 20% (ora 18,8%): niente banche.
+- Niente rinforzi sull'industria (17,7%) né su ISP, PIRC e A2A, in perdita.
+
+**Stop:** ISP 5,34, AMP 10,79, PIRC 5,92, UNI 22,6, PRY 91,9, A2A 2,02, FBK 18,75, PST 21,65, ENEL 8,31, LDO 44,1, UCG 66,2, BRE 8,5, CPR 5,67, SL circa 33,5.
+
+**Prezzi corretti:** LDO 62, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,45, PST 27, ENEL 10,5, BZU 50 (torto 38,5), DIA 82 (torto 69,5), INW 8,1 (torto 6,85), SL 43 (torto 33,5), BRE 11, CPR 7,0, TEN 29.
