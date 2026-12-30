@@ -4448,3 +4448,48 @@ Testimone: **Mercoledì 30/12, apertura delle 09:19.** Patrimonio 103.351 € (+
 
 **Prezzi corretti:** LDO 62, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,45, PST 27, ENEL 10,5, BZU 50 (torto 38,5), DIA 82 (torto 69,5), INW 8,1 (torto 6,85), SL 43 (torto 33,5), BRE 11, CPR 7,0, TEN 29.
 30/12 09:21 [apertura] sveglia 2026-12-30-apertura già fatta: non riparte
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files:  50%|█████     | 1/2 [00:00<00:00,  9.21it/s]Fetching 2 files: 100%|██████████| 2/2 [00:06<00:00,  3.93s/it]Fetching 2 files: 100%|██████████| 2/2 [00:06<00:00,  3.35s/it]
+30/12 12:44 [meta] patrimonio 103,171.25 € — 0 ordini eseguiti, 0 respinti
+Analisi: Mercato tranquillo nell'ultima seduta dell'anno. Il petrolio scende. Le banche del FTSE MIB sono salite del 3,3% in 5 giorni e l'energia del 4,4%, mentre il lusso resta debole a 20 giorni (-5,5% per i consumi non essenziali dell'indice).
+
+Le notizie sui titoli in portafoglio non cambiano le tesi:
+- Prysmian evita la multa Antitrust da 57 milioni: leggermente positivo.
+- Poste completa l'acquisto del 20% del Polo Strategico Nazionale per 19,9 milioni: importo piccolo.
+- Su Amplifon il giudizio positivo è confermato, con obiettivo a 16 euro.
+- Per UniCredit resta aperto il confronto con Commerzbank.
+
+L'acquisto di 70 Sanlorenzo è stato eseguito a 37,2. I contanti sono al 38,9%, dentro la fascia 20-40%. Nessun titolo è vicino allo stop o oltre il -6%. Non c'è motivo di intervenire: lascio attive le tre soglie della mattina.
+Testimone: **Mercoledì 30/12, metà seduta delle 12:46.** Patrimonio 103.171 € (+3,17%), contanti 40.160 € (38,9%).
+
+**Fatto:** nessun ordine a questa sveglia. All'apertura sono state comprate 70 SL a 37,2. Riscritte le soglie di oggi: compra 70 BZU sotto 43,4, vendi 225 AMP sopra 13,8, vendi 115 BRE sopra 11.
+
+**Da controllare per primo alla chiusura**
+1. È scattata una soglia? Se AMP o BRE sono state vendute e BZU no, preparare una soglia d'acquisto per almeno metà dell'incasso.
+2. Se non cambia nulla, nessun ordine: solo il bilancio della giornata. Massimo 2 tranche oggi (SL è la prima).
+
+**Calendario:** oggi dovrebbe essere l'ultima seduta dell'anno, la prossima lunedì 4/1. Il 31/12 va verificato se arriva una sveglia.
+
+**Settimana del 4/1**
+- Contanti fra 30% e 40%: investire il 4-6% del patrimonio in 2 tranche. Se superano il 40%: 8-10%.
+- Prima tranche entro martedì 5/1, con soglie almeno il 2% sotto il prezzo, su almeno 3 candidati di settori diversi e almeno 2 giorni.
+- Candidati: BZU (44,66), INW (7,965, soglia 7,7), DIA (79,74, soglia 77,6; salute già al 5,8%). TEN è sui massimi (29,54): solo a 26,5 o meno.
+- SL non si ricompra questa settimana. In seguito, rinforzi solo se è in guadagno.
+
+**Titoli da sorvegliare**
+- A2A: 2,209, -1,8%. Esame della tesi sotto 2,114. Seguire il voto sull'idroelettrico.
+- PIRC: 6,415, -2,4%. Esame sotto 6,18.
+- ISP: 5,851, -1,4%. Esame sotto 5,577. OPAS su MPS: adesioni al 21,7%.
+- SL: 36,96, -0,6%. Esame sotto 34,97.
+- ENEL: 10,054. Acconto di 0,245 €, stacco il 18/1.
+- PRY: 105,8, pesa circa il 7,6%: niente rinforzi. Evitata la multa Antitrust da 57 milioni.
+- PST: 24,80. Nuovo piano industriale entro il primo trimestre 2027.
+- LDO (62,01), UNI (29,39) e CPR (6,894) sono intorno al prezzo corretto: tenere le quote rimaste.
+
+**Regole sempre valide**
+- Finanza sotto il 20% (ora 18,8%): niente banche.
+- Niente rinforzi sull'industria (17,7%) né su ISP, PIRC, A2A e SL, in perdita.
+
+**Stop:** ISP 5,34, AMP 10,79, PIRC 5,92, UNI 22,6, PRY 91,9, A2A 2,02, FBK 18,75, PST 21,65, ENEL 8,31, LDO 44,1, UCG 66,2, BRE 8,5, CPR 5,67, SL 33,48.
+
+**Prezzi corretti:** LDO 62, PRY 135, FBK 25, UCG 88, UNI 29, AMP 13,8, PIRC 7,3, A2A 2,45, PST 27, ENEL 10,5, BZU 50 (torto 38,5), DIA 82 (torto 69,5), INW 8,1 (torto 6,85), SL 43 (torto 33,5), BRE 11, CPR 7,0, TEN 29.
